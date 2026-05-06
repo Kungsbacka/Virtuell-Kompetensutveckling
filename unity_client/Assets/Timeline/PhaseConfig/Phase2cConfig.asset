@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9e957eca74c92445aca5fd54ca0d6f2, type: 3}
+  m_Name: Phase2cConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseTriggersConfig
+  voiceLines:
+  - agentName: Jazmine
+    audioClipName: 2c_1_jaz
+  - agentName: Dante
+    audioClipName: 2c_2_dan
+  - agentName: Theo
+    audioClipName: 2c_3_the
+  focus:
+  - agentName: Jazmine
+    focusPoint: 
+    focusWeight: 1
+    focusDuration: 2
+  - agentName: Dante
+    focusPoint: FP_Jazmine
+    focusWeight: 0.3
+    focusDuration: 3
+  - agentName: Dante
+    focusPoint: FP_Theo
+    focusWeight: 0.3
+    focusDuration: 1
+  - agentName: Theo
+    focusPoint: FP_Dante
+    focusWeight: 0.5
+    focusDuration: 1

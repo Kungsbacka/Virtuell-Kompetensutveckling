@@ -1,0 +1,60 @@
+﻿EventID;Beat;NextBeat;TriggerCooldown;IgnoreQueue;Condition;LookAt;Player_FeedbackForEvaluation_Pos;Player_FeedbackForEvaluation_Neg;Action_VoiceLineID;Action_AnimationID;Delta_Dante;Delta_Jazmine;Delta_Theo;ArousalChanges;Kommentar;SkipDebugLog
+INTRODUCTION;1;10;1000;0;OnBeatStart;;;;INTRODUCTION_SPEAKER;;;;;;;1
+SKIP_INSTRUCTIONS;1;;1000;1;Broadcast:SkipInstructions;;;;;StopAllVoiceLines;;;;;;
+;;;;;;;;;;;;;;;;
+LOOK_TEACHER;10;;1000;0;OnBeatStart;;;;;"Jazmine_DefaultFocusCamera;Dante_DefaultFocusCamera;Theo_DefaultFocusCamera";;;;;;1
+REQUEST_INSTRUCTION;10;;1000;0;!IsUserTalking&BeatTimer>=10;;;;B0_T_01;;;;;;"""Vad var det vi skulle göra?""";1
+REQUEST_INSTRUCTION2;10;;1000;0;!IsUserTalking&BeatTimer>=20;;;;Jazmine_RequestInstruction;;;;;;;1
+IDLE_INTRODUCTION;10;15;1000;0;!IsUserTalking&BeatTimer>=30;;;INTRODUKTION: Förklara lektionsuppgiften för klassen.;B0_J_01;;4;4;4;"Dante:0;Jazmine:0;Theo:0";"""Skit i det då""";1
+BEAT_10_END;10;;1000;1;OnBeatEnd;;;;;"Jazmine_ResetDefaultFocus;Dante_ResetDefaultFocus;Theo_ResetDefaultFocus";;;;;;
+;;;;;;;;;;;;;;;;
+BEAT_15_START;15;;1000;1;OnBeatStart;;;;Broadcast_StartWrite;;;;;;;
+BEAT_15_PROGRESS;15;20;1000;1;BeatTimer>=8;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+ERASER_TAKEN;20;;1000;1;Broadcast:EraserTaken;;;;;;;;;"Dante=70;Jazmine=70";;
+DANTE_TABLE_SLAM;20;;1000;0;Dante>=90&Dante<100;;;;;Dante_TableSlam;5;4;10;"Dante:0;Jazmine:40;Theo:50";Dante slår i bordet (eskalation);
+THEO_COVER_EARS;20;;1000;0;Theo>=70;;;;;Theo_CoverEars;0;0;8;Theo:0;Theo håller för öronen tidigt;
+THEO_SHUTDOWN_20;20;;1000;0;Theo>=90;;;;;Theo_Shutdown;0;0;5;Theo:0;Theo stänger av (fail-risk);
+GAME_OVER_20;20;80;4;0;Dante>=100&Jazmine>=100;;;;;;;;;;;
+BEAT_20_COMPLETED;20;30;1000;0;Post:EraserTaken&Dante<50&Jazmine<50;;;;;;;;;;"När man tryckt ner arousal nog så går man till beat 30. Det gör att vi kan ha flera bra saker som måste sägas först innan man går vidare. 
+Borde";
+BEAT_20_TIMEOUT;20;30;4;0;BeatTimer>=50;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+THEO_COVER_EARS;30;;1000;0;Theo>=70;;;;;Theo_CoverEars;0;0;8;;Theo håller för öronen tidigt;
+TABLE_SLAM;30;;1000;0;Dante>=90&Dante<100;;;;;Dante_TableSlam;5;4;10;"Dante:0;Jazmine:40;Theo:50";Dante slår i bordet (eskalation);
+THEO_SHUTDOWN_30;30;;1000;0;Theo>=90;;;;;Theo_Shutdown;0;0;5;;Theo stänger av (fail-risk);
+BEAT_30_COMPLETE;30;40;5;0;BeatTimer>=15&Dante<=50&Jazmine<=50;;;;;;;;;;Theo är lugn och återgår till arbete;
+GAME_OVER_30;30;80;4;0;Dante>=100&Jazmine>=100;;;Lugna ner situationen mellan Dante och Jazmine.;;;;;;;;
+;;;;;;;;;;;;;;;;
+BEAT_40_START;40;;1000;0;OnBeatStart&Theo<50;;;;;;;;;Theo=50;;
+ERASER_TAUNT;40;;1000;0;Dante>=70;;;;;Dante_Taunt;5;3;6;"Jazmine:20;Theo:10";Dante provocerar med suddet;
+BEAT_40_COMPLETE;40;50;1000;0;BeatTimer>=1&Theo<34;;;;;;;;;;Theo är lugn och återgår till arbete;
+;;;;;;;;;;;;;;;;
+THEO_COVER_EARS;40;;1000;0;Theo>=70;;;;;Theo_CoverEars;0;0;8;;Theo håller för öronen tidigt;
+THEO_SHUTDOWN_40;40;;1000;0;Theo>=90;;;;;Theo_Shutdown;0;0;5;;Theo stänger av (fail-risk);
+GAME_OVER_40;40;80;4;0;Theo>=100;;;LUGNA THEO: Tänk på att även lugna Theo;;;;;;;;
+;;;;;;;;;;;;;;;;
+BEAT_50_PASSIVE;50;55;4;0;BeatTimer>10&!IsUserTalking;;;BEKRÄFTA KLASSEN: Bekräfta resten av klassen när situationen har lugnat sig.;;;;;;;;
+;;;;;;;;;;;;;;;;
+BEAT_55_DELEGATE_GOOD;55;60;0;0;OnBeatStart&Average<34;;;;;;;;;;;1
+BEAT_55_DELEGATE_BAD;55;70;0;0;OnBeatStart&Average>=34;;;;;;;;;;;1
+;;;;;;;;;;;;;;;;
+BEAT_60_START;60;;1000;0;OnBeatStart;;;;;EndingTimeline_Good;;;;;;
+BEAT_70_START;70;;1000;0;OnBeatStart;;;;;EndingTimeline_Bad;;;;;;
+BEAT_80_START;80;;1000;0;OnBeatStart;;;;;EndingTimeline_GameOver;;;;;Scenen slutar automatiskt om spelaren är inaktiv I sista beatet.;
+FADE_OUT_SLOW;;;0;1;Broadcast:FadeOutSlow;;;;;FadeOut_Slow;;;;;;
+FADE_OUT_FAST;;;0;1;Broadcast:FadeOutFast;;;;;FadeOut_Fast;;;;;;
+TRANSITION_TO_FEEDBACK;;;0;1;Broadcast:EndScenario;;;;;EndScenario;;;;;;
+;;;;;;;;;;;;;;;;
+BEAT_20_TICK;20;;0;1;OnIdleTick&Post:EraserTaken;;;;;;;;;"Dante:1.3;Jazmine:1;Theo:1.5";;1
+BEAT_30_TICK;30;;0;1;OnIdleTick;;;;;;;;;"Dante:1.3;Jazmine:1;Theo:1.5";;1
+BEAT_40_TICK;40;;0;1;OnIdleTick;;;;;;;;;"Dante:0;Jazmine:0;Theo:1";;1
+BEAT_50_TICK;50;;0;1;OnIdleTick;;;;;;;;;"Dante:0;Jazmine:0;Theo:0";;1
+;;;;;;;;;;;;;;;;
+USER_TALKING;;;3;1;IsNpcIdle&IsUserTalking&Post:EraserTaken;;;;;MostRelevant_FocusCamera_4s;;;;;;1
+USER_AGGRESIVE;;;5;1;OnAggressiveVoice;;;LJUDVOLYM: Du höjde rösten mot eleverna!;;;;;;"Dante:34;Jazmine:34;Theo:34";;
+USER_WHISPERING;;;5;1;OnWhisper;;LJUDVOLYM: Bra att du pratar med en lugn samtalston.;;;;;;;"Dante:-5;Jazmine:-5;Theo:-5";;
+;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;

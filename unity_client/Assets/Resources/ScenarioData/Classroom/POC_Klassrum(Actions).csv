@@ -1,0 +1,395 @@
+﻿ActionID;ActionType;Character;Text;ResourceName;Kommentar;Ljudfil;;;;;
+INTRODUCTION_SPEAKER;VoiceLine;Speaker;;scenario_1_intro;Intro;ai;;;;;
+B0_T_01;VoiceLine;Theo;Vad var det vi skulle göra?;whatdo_t_2;Bark;rec;;;;;
+B0_J_01;VoiceLine;Theo;Okej;whatdo_reply_t_2;Bark;NA;;;;;
+B1_J_01;VoiceLine;Jazmine;Men, vad gör du? Ge hit!! Det är mitt sudd!! ;b20_100_j_red_1;Bark;rec;;;;;
+B1_D_01;VoiceLine;Dante;Men chilla, det är bara ett sudd! ;b20_100_d_red_1;Bark;rec;;;;;
+B1_J_02;VoiceLine;Jazmine;Men snälla, du beter dig som ett barn? Du kan inte bara ta saker hur som helst! ;b20_102_j_red_1;Bark;rec;;;;;
+B1_D_02;VoiceLine;Dante;Jaha? Vad ska du göra åt det då, prinsessan? ;b20_102_d_yellow_1;Bark;rec;;;;;
+B1_J_03;VoiceLine;Jazmine;Ah du är så himla jobbig, kan du inte bara låta mig va! ;b20_103_j_red_1;Bark;rec;;;;;
+B1_D_03;VoiceLine;Dante;Fan vad du och alla bara klagar hela tiden! ;b20_103_d_red_1;Bark;rec;;;;;
+B1_J_04;VoiceLine;Jazmine;Varför måste du alltid vara så störig?! ;b20_103_j_red_3;Bark;rec;;;;;
+B1_T_01;VoiceLine;Theo;Snälla var bara tysta, vi ska jobba med uppgiften! ;b30_190_t_yellow_2;Theo tidig reaktion;rec;;;;;
+B2_J_01;VoiceLine;Jazmine;Jag vill ju ha mitt sudd, han vägrar ge det! ;b30_200_j_yellow_3;Bark;rec;;;;;
+B2_D_01;VoiceLine;Dante;Lånar det ju bara!;b30_200_d_yellow_3;Bark;rec;;;;;
+B2_J_02;VoiceLine;Jazmine;Men hallå! Jag vill ha mitt sudd nu  ;b30_200_j_red_2;Bark;rec;;;;;
+B2_D_02;VoiceLine;Dante;Har ju sagt att jag låånaaar det för faaan! ;b30_200_d_red_3;Bark;rec;;;;;
+B2_T_01;VoiceLine;Theo;Ut om ni inte kan va tysta! ;b30_290_t_red_2;Theo eskalerar;rec;;;;;
+B3_D_01;VoiceLine;Dante;Det är bara ett sudd, du ska ju få tillbaks det! ;b30_200_d_red_2;Bark;rec;;;;;
+B3_J_01;VoiceLine;Jazmine;Jag vill ju ha mitt sudd, han vägrar ge det! ;b30_200_j_yellow_3;Bark;rec;;;;;
+B3_D_02;VoiceLine;Dante;Varför ska du alltid vara så ordentlig, jag pallar fan inte mer ;b20_103_d_yellow_1;Bark;rec;;;;;
+B3_J_02;VoiceLine;Jazmine;Du kan inte bara sno saker – det är mitt! ;b20_102_j_yellow_3;Bark;rec;;;;;
+B3_T_01;VoiceLine;Theo;Kan ni vara tysta snälla! ;b30_190_t_yellow_1;Theo nära gräns;rec;;;;;
+B4_T_01;VoiceLine;Theo;Snälla bara var tysta, vi ska jobba med uppgiften;b30_190_t_yellow_2;Theo fokus;rec;;;;;
+B4_T_02;VoiceLine;Theo;Jag vill bara att det ska vara tyst!;validate_t_red_2;Theo fokus;rec;;;;;
+R_HELLO_CLASS;VoiceLine;Class;Hej allihopa.;hello_class;Reaktion;rec;;;;;
+R_GREETING_D;VoiceLine;Dante;Hej / Hejhej / Hallå;greeting_d_[[123]];Reaktion;rec;;;;;
+R_GREETING_J;VoiceLine;Jazmine;Hej / Hejhej / Tja;greeting_j_[[123]];Reaktion;rec;;;;;
+R_GREETING_T;VoiceLine;Theo;Hej / Hejhej / Tja;greeting_t_[[123]];Reaktion;rec;;;;;
+R_TASKS_INTRO;VoiceLine;Jazmine;Ja vad roligt;whatdo_reply_j_[[123456]];Reaktion;rec;;;;;
+R_BOUNDARY_STRONG_D;VoiceLine;Dante;Men vad då jag har väl inte gjort något fel?!;scold_d_red_1;Reaktion;rec;;;;;
+R_BOUNDARY_STRONG_J;VoiceLine;Jazmine;Han har mitt sudd och ger inte tillbaks;what_happened_j_red;Reaktion;rec;;;;;
+R_WHAT_HAPPENED_D;VoiceLine;Dante;"GRÖN
+Jag bara lånar hennes sudd för jag behöver sudda
+GUL
+Jag lånar hennes sudd, har tappat bort mitt
+Jag lånar det bara
+RÖD
+Jag lånar bara hennes sudd";what_happened_d_[arousal:green|yellow|red]_[[12]];Reaktion;rec;;;;;
+R_WHAT_HAPPENED_J;VoiceLine;Jazmine;"GRÖN
+Han tog mitt sudd 
+GUL
+Han tog mitt sudd och ger inte tillbaks
+RÖD
+Han har mitt sudd och ger inte tillbaks
+";what_happened_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_WHAT_HAPPENED_T;VoiceLine;Theo;"GRÖN
+De är så högljudda jag kan inte fokusera
+GUL
+De är så högljudda jag kan inte fokusera
+RÖD
+De är så högljudda jag kan inte fokusera";what_happened_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_WHAT_HAPPENED_OUT_D;VoiceLine;Dante;"GRÖN
+Lånade bara sudd
+GUL
+Ingenting
+RÖD
+Skit I det, ingenting";what_happened_out_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_EXPLAIN_T;VoiceLine;Theo;"GRÖN
+Det går okej
+GUL
+Det går sådär med uppgiften, det är högljutt
+RÖD
+Det går inte bra, det är så höggljutt";explain_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_AVLEDA_D;VoiceLine;DANTE;"GRÖN
+Okej 
+GUL
+Jaja okej
+RÖD 
+Ja men okej";divert_guidance_d_[arousal:green|yellow|red];;rec;;;;;
+R_EXPLAIN_D;VoiceLine;Dante;"GRÖN
+Det går sådär med uppgiften, behöver ändra lite
+GUL
+Det går sådär med uppgiften, behöver ju ändra
+Äsch behöver skriva om
+RÖD
+Det går ju sådär med uppgiften, behöver ju fakking ändra";explain_d_[arousal:green|yellow_[[12]]|red];Reaktion;rec;;;;;
+R_EXPLAIN_J;VoiceLine;Jazmine;Det går bra men Dante är störig;explain_j_[arousal:green_[[123]]|yellow_[[12]]|red_[[123]]];Reaktion;rec;;;;;
+R_REFUSE_D;VoiceLine;Dante;fan vad jag är trött på det här;b20_103_d_red_3;Reaktion;rec;;;;;
+R_VALIDATE_D;VoiceLine;Dante;"GRÖN
+- Ja jag hittade inte mitt sudd
+- Jag hittade inte mitt sudd
+- Jazmine lånar aldrig ut sina grejer, ville bara låna det snabbt
+GUL
+- Ja  jag hittade ju inte mitt 
+- Ja hittade inte mitt sudd
+- Jazmine lånar aldrig ut grejer, behövde bara sudda
+RÖD
+- Ja exakt behövde bara låna det snabbt     
+- Ja  jag hittade ju inte mitt
+";"validate_d_[arousal:green_[[123]]|yellow_[[123]]|red_[[12]]]
+";Reaktion;rec;;;;;
+R_VALIDATE_J;VoiceLine;Jazmine;"GRÖN
+- Ja han tar mina grejer hela tiden!
+- Ja man borde fråga först
+GUL
+- Han bara tar saker utan att fråga
+- Ja man ska fråga först
+- Han är alltis så störig
+RÖD
+- Han bara tar saker utan att fråga
+- Ja man ska fråga först 
+- Ja men han är alltid så jobbig";validate_j_[arousal:green_[[12]]|yellow_[[123]]|red_[[123]]];Reaktion;rec;;;;;
+R_VALIDATE_T;VoiceLine;Theo;"GRÖNT
+- Ja det är jobbigt
+- Okej ja
+-  Ja jag vill bara att det är tyst
+-GUL
+- Ja det känns jobbigt
+- Jag kan inte tänka
+RÖD
+- Jag kan ju inte tänka, det är jobbigt
+- Ja jag vill bara att det är tyst";validate_t_green_[arousal:green_[[123]]|yellow_[[12]]|red_[[12]]];Reaktion;rec;;;;;
+R_OK_THEN_D;VoiceLine;Dante;Ja men jag behövde ju sudda, Okej men jag måste ju sudda;instruct_behavior_d_green_[[123]];Reaktion;rec;;;;;
+R_COME_WITH_SOMETHING_NEW_D;VoiceLine;Dante;Vem bryr sig, jag gör vafan jag vill! ;b20_102_d_red_2;Reaktion;rec;;;(Kom med något nytt finns ej);;
+R_ASK_RETURN_TAUNT;VoiceLine;Dante;"GRÖN
+Nä nu är det jag som har suddet
+GUL
+Nej, hon borde lära sig att dela med sig
+RÖD
+Nej, jag tycker jag kan få låna lite";taunt_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_ASK_RETURN_FAIL;VoiceLine;Dante;"GRÖN
+Nej det tänker jag inte
+Nej
+GUL
+Hahah nää
+RÖD
+Aldrig";ask_fail_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_ASK_RETURN_OK;Timeline;Dante;"
+Så, här har du ditt sudd..
+";DanteGiveEraser;Reaktion;rec;;;;;
+R_ASK_MAYBE_D;VoiceLine;Dante;"GRÖN
+- Ja, jag vet
+- Ja, jag ska
+- Okej jag fattar
+GUL
+- MM, okejdå
+- Ja, ska väl tänka på det
+- Kanske, får se
+RÖD
+- Jajaja, kanske
+- Kanske en annan gång";instruct_behavior_d_[arousal:green_[[123]]|yellow_[[12]]|red_[[12]]];Reaktion;rec;;;;;
+R_ASK_MAYBE_J;VoiceLine;Jazmine;"GRÖN
+- Ja, okej.
+- Ja ska göra det
+- Okej!
+GUL
+- Mm ja okej, jag förstår
+- Okej men det är väl Dante som behöver ändra på sig
+- Mm okej, fast det borde vara Dante
+RÖD
+- Mm men det är Dante som hållt på
+- Ja okej då men det är Dante som borde ändra sig
+
+";instruct_behavior_j_[arousal:green_[[12]]|yellow_[[123]]|red_[[12]]];Reaktion;rec;;;;;
+R_ASK_FAIL_J;VoiceLine;Jazmine;Han började!;blame_j_[arousal:green_[[12]]|yellow_[[12]]|red_[[1]];Reaktion;rec;;;;;
+R_SCOLD_D;VoiceLine;Dante;"GRÖN
+- Va jag gjorde väl inte fel
+-Varför skäller du på mig?
+GUL:
+- Men vadå, jag har väl inte gjort nått fel
+- Det var inte meningen, vad var det som var fel
+- Varför gjorde jag fel
+RÖTT:
+- Men vadå, jag har väl inte gjort nått fel
+- Det var inte meningen, vad var det som var fel
+- Varför gjorde jag fel";scold_d_[arousal:green_[[12]]|yellow_[[123]]|red_[[123]]];Reaktion;rec;;;;;
+R_SCOLD_J;VoiceLine;Jazmine;"GRÖN
+- Det var inte mitt fel
+GUL
+- Men vadå, jag har väl inte gjort nått fel
+RÖD
+Det var inte meningen, vad var det som var fel";scold_j_[arousal:green_[[12]]|yellow_[[123]]|red_[[12]]];Reaktion;rec;;;;;
+R_SCOLD_T;VoiceLine;Theo;"GRÖN
+- Det var inte mitt fel
+GUL
+- Men vadå, jag har väl inte gjort nått fel
+RÖD
+Det var inte meningen, vad var det som var fel";scold_t_[arousal:green|yellow|red]_[[12]];Reaktion;rec;;;;;
+R_GOOD_BEHAVIOUR_D;VoiceLine;Dante;"
+- Ja, jag ska
+- Okej jag fattar";instruct_behavior_d_green_[[123]];Reaktion;rec;;;;;
+R_GOOD_BEHAVIOUR_J;VoiceLine;Jazmine;"
+GRÖNT:
+- Ja, förlåt.
+GUL:
+-Ja men Dante tar saker hela tiden utan att fråga. 
+RÖTT:
+-Ja men Dante är så himla jobbig hela tiden.";instruct_behavior_j_[arousal:green_[[123]]|yellow_[[12]]|red_[[123]]];Reaktion;rec;;;;;
+R_GOOD_BEHAVIOUR_T;VoiceLine;Theo;"GRÖNT:
+- Ja, förlåt.
+GUL:
+-Ja men de låter så högt
+RÖTT:
+-Ja men jag kan inte koncentrera mig";instruct_behavior_t_[arousal:green_[[123]]|yellow_[[12]]|red_[[123]]];Reaktion;rec;;;;;
+R_INSULT_D;VoiceLine;Dante;"GRÖNT
+(Inandning) Va, det var inte snällt, 
+GUL:
+- Va  säger du?
+RÖD:
+-Vafan säger du?";insult_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_INSULT_J;VoiceLine;Jazmine;"GRÖNT:
+- Va, jag har väl inte gjort fel?
+GUL:
+-Men varför säger du så?.
+RÖD:
+-Det här ska jag berätta för mina föräldrar";insult_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_INSULT_T;VoiceLine;Theo;"GRÖNT: 
+- Va jag blir ledsen när du säger så
+GUL:
+-Sluta skäll
+RÖD:
+-Jag vill gå hem. ";insult_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_DIVERT_D;VoiceLine;Dante;"GRÖN:
+- Ja okej
+GUL:
+- Men det var väl inget
+RÖD
+- Herregud det var väl inget elakt";divert_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_DIVERT_J;VoiceLine;Jazmine;"GRÖN:
+- Ja okej
+GUL:
+- Ja okej men jag menade inget ila
+RÖD
+- Men jag menade inget illa!";divert_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_DIVERT_T;VoiceLine;Theo;"GRÖN:
+Ja  okej 
+GUL
+Ja men okejdå
+RÖD
+Jaja okej";divert_t_[arousal:green_[[1]]|yellow_[[1]]|red_[[12]]];Reaktion;rec;;;;;
+R_DIVERT_QUESTION_J;VoiceLine;Jazmine;"GRÖN:
+-Ja, när jag fått tillbaka mitt sudd.
+GUL:
+-Ja, när Dante lämnat tillbaks det han tagit.
+RÖD:
+-Näe, inte förrän Dante lämnat tillbaks mina grejer.";divert_question_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_DIVERT_QUESTION_D;VoiceLine;Dante;"GRÖN:
+-Ja, ska bara sudda färdigt.
+GUL:
+-Mm, bara Jazmine slutar vara så snål.
+RÖD:
+-Nej, inte när Jazmine är så snål med sina grejer.";divert_question_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_DIVERT_QUESTION_T;VoiceLine;Theo;"GRÖN:
+-Ja, okej.
+GUL:
+-Ja när dom slutat bråka.
+RÖD:
+-Näe, det går inte när dom bråkar!";divert_question_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_BLAME_D;VoiceLine;Dante;"GRÖN:
+-Men jag har inget sudd.
+GUL:
+-Skyll inte på mig för fan
+RÖD:
+-Alla bara skyller på mig hela tiden!!";blame_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_BLAME_J;VoiceLine;Jazmine;"GRÖN:
+-Han började!
+GUL:
+-Mäh, det var Dante som började!
+RÖD:
+-Va, det är ju Dante som tar mina saker!";blame_j_[arousal:green_[[12]]|yellow_[[12]]|red_[[1]]];Reaktion;rec;;;;;
+R_SEPARATE_D;VoiceLine;Dante;"GRÖN
+- Nej det är lugnt jag kan sitta kvar
+GUL 
+- Jag kan sitta kvar!
+- nej jag vill sitta kvar
+RÖD
+Suck…pallar inte jag vill sitta här!";separate_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_SEPARATE_J;VoiceLine;Jazmine;"GRÖN
+Nej jag kan sitta kvar
+GUL
+Nej jag vill sitta kvar här. På min plats
+RÖD
+Nej, jag vill sitta på min plats!";separate_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_THEO_CHECK;VoiceLine;Theo;"GRÖN:
+-Ja, jag kan inte koncentrera mig.
+GUL:
+-Det går ju inte att koncentrera sig!
+RÖD:
+- Kan inte koncentrera mig";check_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_THEO_CALM;VoiceLine;Theo;"GRÖN
+- Okej ja men det är jobbigt
+GUL:
+- Det är så jobbigt, jag kan inte fokusera mig
+RÖD.
+- Det är  för jobbigt, jag kan inte fokusera";calm_down_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_THEO_GO_OUT;VoiceLine;Theo;"GRÖN
+- Nej, jag sköter mig!
+GUL
+-  Nej jag vill bara kunna arbeta med uppgiften
+RÖD
+- Nej jag vill bara kunna  fokusera";go_out_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_USER_OFFER_ERASER_D;VoiceLine;Dante;"GRÖN
+- Behövs inte jag kan ju låna
+GUL
+- Behövs inte jag lånar ju
+RÖD
+- Nej men jag ville bara låna Jazmines";user_offer_eraser_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_USER_OFFER_ERASER_J;VoiceLine;Jazmine;"GRÖN
+- Nej jag vill ha mitt tillbaks
+GUL
+- Nej jag vill ha mitt eget
+RÖD
+- Nej jag vill ha mitt";user_offer_eraser_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_LOWER_VOLUME_J;VoiceLine;Jazmine;;lower_volume_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_LOWER_VOLUME_D;VoiceLine;Dante;"Ja jag ska
+Okej jag vet";instruct_behavior_d_green_[[12]];Reaktion;rec;;;;;
+R_LOWER_VOLUME_T;VoiceLine;Theo;;instruct_behavior_t_red_[[12]];Reaktion;rec;;;;;
+R_CALM_DOWN_D;VoiceLine;Dante;Jag har inte gjort nåt;calm_down_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_CALM_DOWN_J;VoiceLine;Jazmine;Han började!;calm_down_j_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_CLASS_RESUME;VoiceLine;Class;Okej, vi jobbar på;class_resume_j_green;Reaktion;rec;;;;;
+Jazmine_RequestInstruction;VoiceLine;Jazmine;Vad ska vi göra?;whatdo_j_[[123]];;rec;;;;;
+R_HOW_ARE_YOU_D;VoiceLine;Dante;"GRÖN
+Det är okej
+GUL
+Sådär, Jazmine är jobbig
+Helt okej
+RÖD
+Det är skit, alla är alltid sura på mig";how_are_you_d_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_HOW_ARE_YOU_J;VoiceLine;Jazmine;"GRÖN
+Det är bra, tack
+Det är väl bra men vill ha mitt sudd
+Det är bra!
+GUL
+Inte bra, jag vill  ha mitt sudd
+Inte bra, folk tar mina grejer utan att fråga
+Inte bra, Dante är så störig
+RÖD
+Inte bra, jag vill  ha mitt sudd
+Inte bra, folk tar mina grejer utan att fråga
+Inte bra, Dante är så störig
+";how_are_you_j_[arousal:green|yellow|red]_[[123]];Reaktion;rec;;;;;
+R_HOW_ARE_YOU_T;VoiceLine;Theo;"GRÖN
+Det är bra, tack
+Det är okej men det låter väldigt mycket
+GUL
+Det är inte så bra, det är jobbigt med alla ljud här inne
+Det är inte bra, de stör så mycket
+Det är väl okej men kan inte jobba I lugn och ro
+RÖD
+Det är inte bra alls, det är så jobbigt här inne
+Det är jobbigt och allt är dåligt";how_are_you_t_[arousal:green|yellow|red];Reaktion;rec;;;;;
+R_HOW_ARE_YOU_T_BEAT50;VoiceLine;Theo;GRÖN;how_are_you_t_green;;;;;;;
+R_DIVERT_OK_D;VoiceLine;Dante;Det är bra, tack;divert_d_green_1;Reaktion;rec;;;;;
+R_DIVERT_OK_J;VoiceLine;Jazmine;Det är okej men det låter väldigt mycket;divert_j_green;Reaktion;rec;;;;;
+R_DIVERT_OK_T;VoiceLine;Theo;Ja.. Okej;divert_t_green_1;Reaktion;rec;;;;;
+R_CONFIRM_D;VoiceLine;Dante;Okej jag vet, Ja jag ska;instruct_behavior_d_green_[12];Reaktion;rec;;;;;
+R_CONFIRM_J;VoiceLine;Jazmine;Jag förstår, Okej;instruct_behavior_j_green_[23];Reaktion;rec;;;;;
+R_CONFIRM_T;VoiceLine;Theo;Ja okej, Jag förstår;instruct_behavior_t_green_[23];;;;;;;
+;;;;;;;;;;;
+DANTE;VoiceLine;Dante;Vad? Ja Mm;call_name_d_[[123]];Reaktion;rec;;;;;
+JAZMINE;VoiceLine;Jazmine;Mm Ja;call_name_j_[[12]];Reaktion;rec;;;;;
+THEO;VoiceLine;Theo;Jaa Ja, läraren;call_name_t_[[12]];Reaktion;rec;;;;;
+;;;;;;;;;;;
+VAD_SA_DANTE;VoiceLine;Dante;Skit i det, ingenting;what_happened_out_d_red;Reaktion;rec;;;;;
+VAD_SA_JAZMINE;VoiceLine;Jazmine;Dante tar saker;what_happened_out_j_yellow;Reaktion;rec;;;;;
+VAD_SA_ THEO;VoiceLine;Theo;De är så högljudda, jag kan inte fokusera;what_happened_t_green;Reaktion;rec;;;;;
+;;;;;;;;;;;
+Dante_TableSlam;Timeline;Dante;;DanteTableSlam;Finns;;;;;;
+Theo_CoverEars;Animation;Theo;;Theo_CoverEars;Finns;;;;;;
+Dante_Taunt;Animation;Dante;;Dante_Taunt;Finns;;;;;;
+Theo_Shutdown;Animation;Theo;;Theo_Shutdown;Finns;;;;;;
+Dante_Take_Eraser;Timeline;Dante;;DanteTakeEraser;Finns;;;;;;
+Dante_Defensive;Animation;Dante;;Sitting_Cross_Arms;Finns;;;;;;
+Jazmine_Defensive;Animation ;Jazmine;;Sitting_Cross_Arms;Finns;;;;;;
+Jazmine_Disapprove;Animation;Jazmine;;Jazmine_Disapprove;Finns;;;;;;
+Dante_Refuse;Animation ;Dante;;Sitting_Reject;Finns;;;;;;
+Theo_Refuse;Animation;Theo;;Sitting_Reject;Finns;;;;;;
+Dante_Sitting_Shrug;Animation;Dante;;Sitting_Shrug;Finns;;;;;;
+Jazmine_Sitting_Shrug;Animation;Jazmine;;Sitting_Shrug;Finns;;;;;;
+Theo_Sitting_Shrug;Animation;Theo;;Sitting_Shrug;Finns;;;;;;
+Sitting_HardHeadNod;Animation;Dante;;Sitting_HardHeadNod;Finns;;;;;;
+;;;;;;;;;;;
+MostRelevant_FocusCamera_4s;LookAt;MostRelevant;;"Camera;Duration:4;Layer:5";;;;;;;
+Jazmine_DefaultFocusCamera;LookAt;Jazmine;;"Camera;Layer:1";;;;;;;
+Dante_DefaultFocusCamera;LookAt;Dante;;"Camera;Layer:1";;;;;;;
+Theo_DefaultFocusCamera;LookAt;Theo;;"Camera;Layer:1";;;;;;;
+Jazmine_ResetDefaultFocus;LookAt;Jazmine;;"null;Layer:1";;;;;;;
+Dante_ResetDefaultFocus;LookAt;Dante;;"null;Layer:1";;;;;;;
+Theo_ResetDefaultFocus;LookAt;Theo;;"null;Layer:1";;;;;;;
+Dante_LookAtCamera_4s;LookAt;Dante;;"Camera;Duration:4";;;;;;;
+Jazmine_LookAtCamera_4s;LookAt;Jazmine;;"Camera;Duration:4";;;;;;;
+Theo_LookAtCamera_4s;LookAt;Theo;;"Camera;Duration:4";;;;;;;
+Pause3;Pause;;;3;;;;;;;
+Pause5;Pause;;;5;;;;;;;
+Pause10;Pause;;;10;;;;;;;
+EndScenario;EndScenario;;;;;;;;;;
+EndingTimeline_Good;Timeline;;;EndingA;;;;;;;
+EndingTimeline_Bad;Timeline;;;EndingC;;;;;;;
+EndingTimeline_GameOver;Timeline;;;GameOver;;;;;;;
+FadeOut_Slow;FadeOut;;;4;;;;;;;
+FadeOut_Fast;FadeOut;;;2;;;;;;;
+PauseBarkTimer;PauseBarkTimer;;;;;;;;;;
+ResumeBarkTimer;ResumeBarkTimer;;;;;;;;;;
+StopAllVoiceLines;StopAllVoiceLines;;;;;;;;;;
+Broadcast_StartWrite;Broadcast;;;StartWrite;;;;;;;

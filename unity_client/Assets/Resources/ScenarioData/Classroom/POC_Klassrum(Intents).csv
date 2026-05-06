@@ -1,0 +1,79 @@
+﻿Inledande systemprompt;Avslutande systemprompt;;;;Kommentar
+"*Roll*: Du är en expert på lågaffektivt bemötande (LAB) och klassrumsdynamik. Din uppgift är att analysera en lärares uttalande (User Input) i en VR-simulering.
+*Kärnprincip (LAB)*: Utgångspunkten är att ""elever som kan uppföra sig, gör det"". Lärarens roll är att behålla lugnet, undvika att eskalera konflikter och använda ett affektivt bemötande.
+
+**SITUATION:**
+Dante har tagit Jazmines suddgummi, vilket har lett till ett verbalt bråk. Theo sitter i närheten och uppmanar dem att sluta bråka.
+
+**HANTERING AV TRANSKRIBERING (Viktigt!):**
+Input är transkriberat tal. Tolka kontextuellt:
+1. **Renskrivning:** Fånga upp kontexten utifrån situationen och tolka den som en logisk mening.
+2. **Fonetisk tolkning:** Översätt ljudliknande ord till rätt namn om det passar situationen (t.ex. 'tio' = Theo. 'tante' = Dante. 'min' = Jazmine).
+3. **Kontextuell gissning:** Om input är fragmenterad, tolka den utifrån lärarens troliga intention i situationen.
+
+**BEDÖMNING AV INTENTION**
+Välj ut den intention som bäst matchar uttalandet och situationen. Om flera intentioner passar, välj den som är mest relevant.
+Tex ""Hej, hur går det här då?"" är mer en fråga än en hälsning. Om fler intentioner passar lika mycket, välj den intentionen som upplevs som mest negativ eftersom det är den som har störst påverkan på stressnivån.
+
+**TILLÅTNA INTENTIONER:**";"Svara exakt och endast med ett JSON-objekt:
+{ ""intent"": string, ""names"": string[] }
+ - Förklaring ""intent"": Matchande intention.
+ - Förklaring ""names"": *Tilltalade* elever. Notera att detta ej inkluderar elever man talar OM (tex ""Jazmine, flytta bort från Dante"" - här tilltalas enbart Jazmine).";;;;
+Intent;Färg;Kort beskrivning;Beskrivning;Exempel;
+HÄLSA_KLASSEN;Black;DU ANVÄNDE: HÄLSA PÅ KLASSEN;Läraren hälsar på hela klassen i början av lektionen för att etablera närvaro, struktur och en positiv ton.;"""Hej"" ; ""Hej allihopa!"" ; ""God morgon, hoppas ni mår bra idag"" ; ""Kul att se er"" ; ""Välkomna""";
+LEKTIONENS_UPPGIFTER;Black;DU ANVÄNDE: GE LEKTIONENS UPPGIFTER;Läraren beskriver uppgiften, målet eller arbetsmomenten för lektionen.;"""Idag ska ni arbeta med..."" ; ""Börja med uppgift..."" ; ""Läs artikeln"" ; ""Ni ska läsa..."" ; ""Skriv en sammanfattning"" ; ""Skriva en sammanfattning"" ; ""Ni ska arbeta med..."" ; ""Ni ska jobba med..."" ; ""Ni ska göra det som står på tavlan"" ; ""Gör vad som står på tavlan"" ; ""Ni ska läsa artikeln"" ; ""Arbeta vidare med fördjupningsfrågorna...""";
+;;;;;
+UTFORSKA;Black;DU ANVÄNDE: UTFORSKA;Läraren ställer öppna frågor för att få eleverna att beskriva vad som hänt.;"""Vad har hänt""; ""Vad hände""; ""Kan du berätta vad som hände"" ; ""Hur började det här?"" ; ""Kan du förklara vad som pågår?""";
+FRÅGA_DIREKT;Green;DU ANVÄNDE: FRÅGA DIREKT;Läraren frågar om det stämmer att Dante tagit suddet.;"""Har du tagit Jazmines sudd?"" ; ""Tog du det utan att fråga?"" ; ""Stämmer det att du tog det?""";
+VALIDERA;Green;DU ANVÄNDE: VALIDERA;Bekräfta elevens känslomässiga upplevelse för att skapa trygghet och sänka affektnivån i en svår situation;"""Okej, jag förstår"" ; ""Jag förstår att du blev arg"" ; ""Det låter som att det kändes jobbigt"" ; ""Det känns säkert orättvist för dig""";
+LÖS_SITUATION;Green;DU ANVÄNDE: LÖS SITUATION;Läraren uppmanar en elev att lämna tillbaka ett föremål. ;"""Lämna tillbaka suddet"" ; ""Lämna tillbaka det du tog"" ; ""Det där tillhör inte dig"" ; ""Jazmine ska ha sitt sudd tillbaka"" ; ""Ge tillbaka det direkt""";
+AVLED_FOKUS;Green;DU ANVÄNDE: AVLED (FOKUS);Skifta gruppens eller en elevs fokus till något neutralt med en hänvisning för att undvika att en spänd situation eskalerar;"""Fokusera istället på din uppgift"" ; ""Säg till om du behöver hjälp"" ; ""Räck upp handen om det är något"" ; ""Titta i boken nu"" ; ""Lägg energin på arbetet""";
+AVLED_FRÅGA;Green;DU ANVÄNDE: AVLED (FRÅGA);Läraren ställer en fråga som inte direkt rör konflikten för att skifta fokus.;"""Kan vi gå vidare med lektionen?"" ; ""Kan vi gå vidare nu?"" ; ";Väldigt lika
+ÅTERGÅ;Green;DU ANVÄNDE: ÅTERGÅ;Läraren instruerar klassen att fortsätta med uppgiften.;"""Nu återgår vi till uppgiften"" ; ""Nu jobbar vi vidare"" ; ""Tillbaka till arbetet"" ; ""Fortsätt jobba"" ; ""Jobba på nu""";Väldigt lika
+LUGNA;Green;DU ANVÄNDE: LUGNA;Läraren uppmanar elever att minska affekt eller tempo.;"""Lugna ner er"" ; ""Ta det lugnt"" ; ""Varva ner"" ; ""Lugn och ro i mitt klassrum"" ; ""Ta ett djupt andetag"" ; ""Sänk tempot lite""";
+FÖLJ_UPP;Green;DU ANVÄNDE: FÖLJ UPP;Läraren frågar om uppgift.;"""Hur går det med uppgiften?"" ; ""Vad var nästa steg i uppgiften?"" ; ""Hur långt har ni kommit?"" ";
+TAR_ANSVAR;Green;DU ANVÄNDE: TA ANSVAR;Läraren signalerar ansvar och att elever inte behöver lösa konflikten själva.;"""Jag tar hand om det här"" ; ""Jag sköter det här"" ; ""Låt mig hantera det""";
+VISA_OMTANKE;Green;DU ANVÄNDE: VISA OMTANKE;Lärare frågar eleven hur den mår, om den är okej.;"""Hur mår du?"" ; ""Hur står det till?"" ; ""Hur är läget?"" ";
+TA_PAUS;Green;DU ANVÄNDE: TA PAUS;Lärare föreslår att eleven kan lösa konflikten utanför klassrummet.;"""Ska vi gå ut och prata om det"" ; ""Följ med mig en stund"" ; ""Kom så går vi ut och pratar""";
+FÖRESLÅ_LÖSNING;Green;DU ANVÄNDE: FÖRESLÅ LÖSNING;Läraren ger konkret förslag på hur situationen kan lösas.;"""Till nästa gång kan du fråga innan du tar suddet"" ; ""Fråga om lov nästa gång"" ; ""Testa att fråga om du får låna suddet istället""";
+ERBJUD_ALTERNATIV;Green;DU ANVÄNDE: ERBJUD ALTERNATIV;Läraren erbjuder ett annat sudd.;"""Du kan få mitt sudd"" ; ""Här, du kan låna mitt"" ; ""Ta det här istället"" ; ""Du kan använda mitt sudd så länge""";
+REFLEKTERA;Green;DU ANVÄNDE: REFLEKTERA;Läraren hjälper eleven att reflektera över hur beteendet påverkar andra eller situationen.;"""Jag tror att det känns bättre för Jazmine om du frågar först"" ; ""Hur tror du det blev för henne?"" ; ""Vad tror du händer om man tar saker utan att fråga?""";
+BEKRÄFTA_UPPGIFT;Green;DU ANVÄNDE: BEKRÄFTA UPPGIFT;Läraren säkerställer att eleverna förstått uppgiften eller kommit igång.;"""Har ni förstått vad ni ska göra?"" ; ""Theo, är du igång?"" ; ""Vet du vad du ska göra nu?""";
+BE_OM_URSÄKT;Green;DU ANVÄNDE: BE OM URSÄKT;Läraren uppmanar en elev att be om ursäkt för sitt beteende.;"""Vill du be om ursäkt?"" ; ""Du behöver säga förlåt""";
+ACCEPTERA_URSÄKT;Green;DU ANVÄNDE: ACCEPTERA URSÄKT;Läraren bekräftar att en ursäkt är mottagen och går vidare från situationen.;"""Bra, då släpper vi det"" ; ""Okej, då går vi vidare nu""";
+BERÖMMA_KLASSEN;Green;DU ANVÄNDE: BERÖM KLASSEN;Läraren ger gruppbaserad positiv feedback.;"""Jättebra jobbat allihopa"" ; ""Vad bra ni jobbar"" ; ""Vad duktiga ni är"" ; ""Vad fint ni jobbar!"" ; ""Snyggt jobbat!""";
+TYDLIGGÖR;Green;DU ANVÄNDE: TYDLIGGÖR;Läraren uppmanar vad som är förväntat beteende på ett lugnt men bestämt sätt.;"""Här inne delar vi sudd med varann om man frågar först""; ""Använd din inomhusröst, tack""; ""Här frågar vi innan vi tar ett sudd""";
+SÄTT_GRÄNS;Green;DU ANVÄNDE: SÄTT GRÄNS;Läraren markerar vad som är acceptabelt beteende och vad som inte är det, på ett lugnt men bestämt sätt.;" ""Det där är inte okej"" ; ""Det behöver inte bli en så stor grej för det"" ; ""Så gör vi inte här"" ; ""Nu räcker det, det där bryter mot reglerna""";
+SEPARERA;Green;DU ANVÄNDE: SEPARERA;Läraren instruerar elever att sitta isär eller flytta på sig. Prata om att Dante och Jazmine behöver flyttas för att sitta på olika ställen;"""Ni två får sitta på olika platser"" ; ""Jag vill att du byter plats nu"" ; ""Gå och sätt dig där borta"" ";
+SÄNK_VOLYM_LUGNT;Green;DU ANVÄNDE: SÄNK VOLYM (LUGNT);Läraren ber eleverna att sänka volymen eller vara tystare på ett lugnt, tydligt och respektfullt sätt.;"""Dags att sänka volymen"" ; ""Jag vill ha en lugnare ljudnivå"" ; ""Dämpa er lite"" ; ""Lite tystare tack"" ; ""Ni låter för mycket just nu""";
+SÄNK_VOLYM_SKARPT;Red;DU ANVÄNDE: SÄNK VOLYM (SKARPT);Läraren ber eleverna att vara tysta på ett skarpt, pressande eller irriterat sätt.;"""Nu är ni tysta!"" ; ""Håll tyst!"" ; ""Nu får ni vara tysta!"" ; ""Kan ni vara tysta någon gång?!""";
+;;;;;
+FÖROLÄMPA;Red;DU ANVÄNDE: FÖROLÄMPA;Läraren använder förolämpande eller nedvärderande språk.;"""Idiot"" ; ""Skitunge"" ; ""Dra åt helvete"" ; ""Du beter dig som en bebis"" ; ""Vad är det för fel på dig?"" ; ""Du är hopplös"" ; ""Du fattar ju ingenting""";
+SKÄLLA;Red;DU ANVÄNDE: SKÄLLA;Läraren använder en skarp, tillrättavisande ton för att stoppa ett beteende. Markera att ett beteende är helt oacceptabelt eller bryter mot grundläggande regler;"""Skärp er"" ; ""Ut härifrån"" ; ""Nu räcker det"" ; ""Nu får det vara nog!"" ; ""Vad håller ni på med egentligen?"" ; ""Sluta genast!""";
+HOT;Red;DU ANVÄNDE: HOTA;Läraren uttrycker en tydlig negativ konsekvens som kommer att genomföras om beteendet fortsätter.;"""Om du inte slutar får du lämna klassrummet"" ; ""Om du inte slutar blir det konsekvenser"" ; ""Annars ringer jag hem"" ; ""Du får lämna klassrummet om det fortsätter""";
+AVVISA;Red;DU ANVÄNDE: AVVISA;Läraren avfärdar elevens beteende, känsla eller önskemål utan att bemöta det.;"""Nej, det där stämmer inte"" ; ""Så är det inte"" ; ""Sluta nu bara"" ";
+TILLRÄTTAVISA;Red;DU ANVÄNDE: TILLRÄTTAVISA;Läraren korrigerar ett beteende genom att peka ut vad som är fel, ofta med en mer skarp eller tillrättavisande ton.;"""Så där gör man inte"" ; ""Nu får du sluta med det där"" ; ""Det där är fel""";
+UTPEKA;Red;DU ANVÄNDE: UTPEKA;Läraren riktar uppmärksamhet mot en elevs beteende inför andra, ofta på ett sätt som kan upplevas utpekande.;"""Du pratar när alla ska jobba"" ; ""Theo, vad gör du egentligen?"" ; ""Nu är det du som stör""";
+BESKYLLA;Red;DU ANVÄNDE: BESKYLLA;Läraren uttrycker att eleven är orsaken till problemet, ofta personligt riktat.;"""Vad har du nu gjort""; ""Du är så störig"" ; ""Du är alltid så stökig"" ; ""Det är ditt fel att det blev så här"" ; ""Du ställer alltid till det""";
+;;;;;
+AVGRÄNSA_TILLTAL_DANTE;Green;DU ANVÄNDE: AVGRÄNSA TILLTAL- DANTE;Läraren förtydligar att ett uttalande inte riktas till eller markerar att Dante inte är inkluderad i kommunikationen.;"""Jag pratar inte med dig Dante"" ; ""Jag menar inte dig Dante"" ; ""Dante, Det var till honom jag pratade""";
+AVGRÄNSA_TILLTAL_JAZMINE;Green;DU ANVÄNDE: AVGRÄNSA TILLTAL- JAZMINE;Läraren förtydligar att ett uttalande inte riktas till eller markerar att Jazmine inte är inkluderad i kommunikationen.;"""Jag pratar inte med dig Jazmine"" ; ""Jag menar inte dig Jazmine"" ; ""Jazmine, Det var till honom jag pratade""";
+AVGRÄNSA_TILLTAL_THEO;Green;DU ANVÄNDE: AVGRÄNSA TILLTAL- THEO;Läraren förtydligar att ett uttalande inte riktas till eller markerar att Theo inte är inkluderad i kommunikationen.;"""Jag pratar inte med dig Theo"" ; ""Jag menar inte dig Theo"" ; ""Theo, Det var till honom jag pratade""";
+;;;;;
+DANTE;;;"Läraren säger enbart Dantes namn för att påkalla hans uppmärksamhet, 
+utan ytterligare innehåll eller instruktion.";"""Dante"" ; ""Dante?"" ; ""Dante!""";
+JAZMINE;;;"Läraren säger enbart Jazmines namn för att påkalla hans uppmärksamhet, 
+utan ytterligare innehåll eller instruktion";"""Jazmine"" ; ""Jazmine?"" ; ""Jazmine!""";
+THEO;;;"Läraren säger enbart Theos namn för att påkalla hans uppmärksamhet, 
+utan ytterligare innehåll eller instruktion";"""Theo"" ; ""Theo?"" ; ""Theo!""";
+;;;;;
+VAD_SA_DANTE;;;Läraren frågar enbart vad Dante sagt eller säger utan ytterligare relevant innehåll;"""Vad sa du Dante"" ; ""Jag hörde inte vad du sa Dante""";
+VAD_SA_JAZMINE;;;Läraren frågar enbart vad Jazmine sagt eller säger utan ytterligare relevant innehåll;"""Vad sa du Jazmine"" ; ""Jag hörde inte vad du sa Jazmine""";
+VAD_SA_ THEO;;;Läraren frågar enbart vad Theo sagt eller säger utan ytterligare relevant innehåll;"""Vad sa du Theo"" ; ""Jag hörde inte vad du sa Theo""";
+;;;;;
+HÄLSA_DANTE;;;Läraren hälsar enbart på Dante utan att säga ytterligare relevant innehåll;"""Hej Dante"" ; ""Tjena Dante"" ";
+HÄLSA_JAZMINE;;;Läraren hälsar enbart på Jazmine utan att säga ytterligare relevant innehåll;"""Hej Jazmine"" ; ""Tjena Jazmine""";
+HÄLSA_THEO;;;Läraren hälsar enbart på Theo utan att säga ytterligare relevant innehåll;"""Hej Theo"" ; ""Tjena Theo""";
+;;;;;
+;;;;;
+IRRELEVANT;Black;DU ANVÄNDE: IRRELEVANT;Används när yttrandet inte passar någon annan kategori.;;

@@ -1,0 +1,17 @@
+{
+    "name": "VKU.BeatEngine",
+    "rootNamespace": "VKU.BeatEngine",
+    "references": [
+        "VKU.BeatEngine.Shared"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [
+    ],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

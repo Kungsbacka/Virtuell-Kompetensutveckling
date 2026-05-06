@@ -1,0 +1,254 @@
+﻿ActionID;ActionType;Character;Text;ResourceName;Kommentar;Ljudfil
+INTRODUCTION_SPEAKER;VoiceLine;Speaker;;scenario_2_intro;;
+Start_hallway;Timeline;;" - Vem är du?  Det är Kajsa som ska jobba med mig idag. Du ska inte vara här.
+ - Vem är du? Vart är Kajsa? Hon ska jobba med mig idag! Gå!
+- Vem är du?  Det är Kajsa som ska jobba med mig. Inte du. ";0_StartPhrase_[[abc]];"BEKRÄFTA_IDENTITET
+SKAPA_TRYGGHET
+NORMALISERA_FÖRÄNDRING";
+1_Entrance;Timeline;Olle;;1_Entrance_[arousal:gul|gul|rod]_[[abc]];;
+2_Hallway;Timeline;Olle;;2_Hallway_[arousal:gul|gul|rod]_[[abc]];;
+3_LivingRoom;Timeline;Olle;;3_LivingRoom_[arousal:gul|gul|rod]_[[abc]];;
+3_reply_LivingRoom;Timeline;Olle;;3_reply_LivingRoom_[arousal:gron|gul|rod]_[[abc]];;
+4_LivingRoom;Timeline;Olle;;4_LivingRoom_[arousal:gron|gul|rod]_[[abc]];;
+5_Kitchen;Timeline;Olle;;5_Kitchen_[arousal:gron|gul|rod]_[[abc]];;
+6_Kitchen;Timeline;Olle;;6_Kitchen_[arousal:gron|gul|rod]_[[abc]];;
+6_reply_Kitchen;Timeline;Olle;;6_reply_Kitchen_[arousal:rod|rod|rod]_[[abcd]];;
+7_Ending;Timeline;Olle;;7_Ending_[arousal:gron|gul|rod]_[[abc]];;
+1_Entrance_yellow;Timeline;;"•	A: ""Men Kajsa sa att hon skulle jobba idag, Hon ska lyssna på mitt band. Var är Kajsa?!""
+•	B: ""Det är fel! Du ska inte vara här. Kajsa ska komma och jobba med mig. hon ska följa med till bandet idag!""
+•	C: ""Var är hon? Du ska inte vara här, det är inte du på bilden. Jag vill ha Kajsa! Hon ska ju följa med mig idag till bandet. "" ";1_Entrance_gul_[[abc]];"BEKRÄFTA_RUTIN
+FÖRTYDLIGA_PLAN
+VISA_SCHEMA
+HÅLLA_FAST_VID_STRUKTUR (vi följer din plan så gott det går)";
+1_Entrance_red;Timeline;;"A: ""JAG VILL INTE ATT DU JOBBAR MED MIG! KAJSA SKA VARA HÄR! HON SKA FÖLJA MED MIG! "" 
+
+B: ""NEJ! NEJ! NEJ!  VART ÄR KAJSA. KAJSA SKA VARA HÄR HON LOVADE JU DET! VI SKA REPA IDAG"" 
+
+C: ""DU LJUGER! KAJSA SKA JOBBA IDAG, DET STÅR SÅ I SCHEMAT! KAJSA SKA VARA HÄR."" JAG GILLAR INTE DIG! JAG VET INTE VEM DU ÄR! VI SKA REPA IDAG"" ";1_Entrance_rod_[[abc]];"BEKRÄFTA_RUTIN
+SKAPA_TRYGGHET
+VALIDERA
+
+SÄTTA_GRÄNS
+FÖRTYDLIGA PLAN (för snabbt framåt)";
+2_Hallway_yellow;Timeline;;"A: Jag vill inte att det är du som följer med, jag känner inte dig! 
+
+B: Du vet inte vart jag ska sen! 
+
+C:  Du kan inget om mig! Du kan inte hjälpa mig! vet du ens vart replokalen är?  ";2_Hallway_gul_[[abc]];"SKAPA_TRYGGHET
+BEKRÄFTA_IDENTITET
+VALIDERA";
+2_Hallway_red;Timeline;;"A: JAG VILL RINGA KAJSA NU!""DU KAN FAN INTE HJÄLPA MIG MED BANDET SEN! 
+
+B: ""JAG STANNAR HÄR TILLS KAJSA KOMMER SÅ VI KAN ÅKA TILL BANDET!"" 
+
+C: ""DU HAR ÄNDRAT ALLT! DET SKA VARA SOM DET STÅR! KAJSA SKA ÅKA MED TILL BANDET!"" ";2_Hallway_rod_[[abc]];"BEKRÄFTA_RUTIN
+FÖRTYDLIGA_PLAN
+HÅLLA_FAST_VID_STRUKTUR
+
+GE_KONTROLLERAT_VAL
+
+HOT";
+3_LivingRoom_yellow;Timeline;;"A: - Idag när jag åkte hem i taxin så fick jag inte åka med Cleo. Jag fick åka med två andra från jobbet... De prata så högt så jag fick ont i öronen. Jag hade glömt mina hörlurar hemma så kunde inte använda dem"" B: -Det var jobbigt i taxin idag.  Mycket ljud och tjat! Jag hade inte mina hörlurar med mig och Cleo fick inte åka i samma taxi som mig utan fick åka med tjötgubbarna"" C: - ""De pratade så högt i taxin och de pratade hela tiden. Jag fick ont i öronen. Jag hade inte mina hörlurar i väskan. Varför fick inte Cleo åka i samma taxi som mig istället för tjötgubbarna"". ";3_LivingRoom_gul_[[abc]];"VALIDERA
+SKAPA_TRYGGHET";
+3_LivingRoom_red;Timeline;;"A: -   ""DET VAR KAOS I TAXIN! DE PRATADE HELA TIDEN!"" ""JAG HADE INGA HÖRLURAR I TAXIN! DET GICK INTE!"" ""TAXIN VAR FÖR HÖG! JAG FICK ONT I ÖRONEN!"" B:  - JAG VILL ÅKA TAXI MED CLEO! INTE MED DEM! DE SKREK I TAXIN! JAG HATAR DET! 
+
+TAXIN VAR FEL! CLEO VAR INTE DÄR! C: - DE PRATADE HÖGT I TAXIN! HELA VÄGEN! JAG FICK ONT I ÖRONEN I TAXIN! DET VAR FÖR MYCKET! VARFÖR FICK INTE CLEO ÅKA MED MIG I TAXIN?! ";3_LivingRoom_rod_[[abc]];"VALIDERA
+SKAPA_TRYGGHET";
+3_reply_LivingRoom_green;Timeline;;"A: ""Det var jobbigt i taxin… men nu är jag hemma. Här är det lugnt. 
+
+B: ""Jag kan ta mina hörlurar nu. Då blir det bättre."" 
+
+C: (OLLE tittar på stresstermometern) ""Den är grön igen. Det är bra."" ";3_reply_LivingRoom_gron_[[abc]];"VALIDERA
+SKAPA_TRYGGHET";
+3_reply_LivingRoom_yellow;Timeline;;"A: ""Jag känner mig orolig.. (Går fram till stresstermometern) 
+
+B: (Går fram till stresstermometern) ""Den är gul… jag vill inte att den ska bli röd."" 
+
+C:  Pekar på stresstermometern. ""Jag behöver hörlurarna nu. Det är fortfarande mycket i huvudet."" (går och tar sina hörlurar och sätter på sig)  ";3_reply_LivingRoom_gul_[[abc]];"VALIDERA
+SKAPA_TRYGGHET";
+3_reply_LivingRoom_red;Timeline;;"A: ""Jag orkar inte mer idag."" 
+
+B: ""Inget mer får bli fel nu."" 
+
+C: ""Det måste funka nu."" ";3_reply_LivingRoom_rod_[[abc]];"VALIDERA
+SKAPA_TRYGGHET
+LUGNA";
+4_LivingRoom_green;Timeline;;"A:  ""Nu är det mat snart, det ska bli gött. 
+
+B: ""Gött med mat, jag börjar bli hungrig. 
+
+C:  Jag är så hungrig nu. Gött med lite mat   ";4_LivingRoom_gron_[[abc]];"VALIDERA
+BEKRÄFTA_RUTIN";
+4_LivingRoom_yellow;Timeline;;"A: ""Det är mat nu va?"" 
+
+B: ""Vi ska äta nu."" 
+
+C:  ""Jag vill äta snabbt så jag hinner.""";4_LivingRoom_gul_[[abc]];"VALIDERA
+BEKRÄFTA_RUTIN";
+4_LivingRoom_red;Timeline;;"A: ""Jag orkar inte mer idag."" 
+
+B: ""Inget mer får bli fel nu."" 
+
+C: ""Det måste funka nu."" ";4_LivingRoom_rod_[[abc]];"VALIDERA
+BEKRÄFTA_RUTIN
+ERBJUDA_ALTERNATIV";
+5_Kitchen_green;Timeline;;"A:  ""Men det här är inte spagetti och köttfärssås!!! Det är fel mat. Jag valde ju mat i morse med Malin - Det var inte köttbullar och makaroner jag valde. ” 
+
+B:  ""Detta är inte samma mat som står på mitt schema!!! Titta på tallriken! Det stämmer inte!  
+
+C: ""Kan du inte läsa mitt schema?! För detta är inte köttfärssås? Det är inte lätt att vara vikarie, Man kan inte så mycket då! Det får väl vara okej för denna gång med köttbullar och makaroner, men gör inte fel nästa gång. Du måste följa mina rutiner. Det är viktigt för mig!  ";5_Kitchen_gron_[[abc]];"FÖRTYDLIGA_PLAN
+SKAPA_TRYGGHET
+ERBJUDA_ALTERNATIV";
+5_Kitchen_yellow;Timeline;;"A:  Vad FAN är det här???? Inte är detta spagetti och köttfärssås som jag valde i morse? Jag Bestämmer själv vad jag ska äta, Du kan ju inte ändra på det jag vill ha. 
+
+B: Titta på veckomatsedel! (Olle pekar på veckomatsedel som sitter på frysen) denna mat åt jag igår! På mitt schema står det KÖTTFÄRSÅS OCH SPAGETTI(säger väldigt tydligt och högljutt)!!!!  Är du blind eller???"" 
+
+C:   Nej tack! Detta kan du äta själv! Titta på mitt schema och lär dig läsa mitt schema! Jag får väl svälta idag! jag ska berätta detta för Kajsa!  ";5_Kitchen_gul_[[abc]];"VALIDERA
+BEKRÄFTA_RUTIN
+MJUK_KORRIGERING
+
+ERBJUDA_ALTERNATIV";
+5_Kitchen_red;Timeline;;"A: ” ÄR DU DUM I HUVUDET! VAD FAN ÄR DETTA FÖR ÄCKLIG MAT! JAG SKULLE ÄTA SPAGETTI OCH KÖTTFÄRSÅS IDAG! JAG VILL INTE JOBBA MED DIG!  
+
+B: ""JAG KAN INTE ÄTA! DET ÄR JU FEL MAT! JAG VILL INTE ATT DU ÄR HÄR INNE, DU KAN JU INGENTING. GÅ UT FRÅN MIN LÄGENHET. DET ÄR INGEN SOM LYSSNAR PÅ MIG! ALLA BESTÄMMER ÖVER MIG!  
+
+C: ""TA BORT DET! DENNA ÄCKLIGA MAT SKA INTE JAG ÄTA! JAG SA JU I MORSE ATT JAG SKA HA SPAGETTI OCH KÖTTFÄRSÅS!  ";5_Kitchen_rod_[[abc]];"LUGNA
+SÄTTA_LUGN_GRÄNS";
+6_Kitchen_green;Timeline;;"A: ""Okej… det blev inte som jag tänkte. Men jag kan äta."" 
+
+B: ""Det är inte rätt mat… men jag kan prova."" 
+
+C: ""Det var gott igår så kan äta det idag igen.  ";6_Kitchen_gron_[[abc]];VALIDERA;
+6_Kitchen_yellow;Timeline;;"A: Det här är fel! 
+
+B:  ""Jag vill bara ha spagetti och köttfärsås."" 
+
+C: ""Jag vill att det ska bli rätt nästa gång.""  ";6_Kitchen_gul_[[abc]];"VALIDERA
+BEKRÄFTA_RUTIN
+ERBJUDA_ALTERNATIV";
+6_Kitchen_red;Timeline;;"A: ""JAG KAN INTE ÄTA!"" 
+
+B: ""TA BORT DEN!"" 
+
+C: ""JAG GÅR HÄRIFRÅN!"" ";6_Kitchen_rod_[[abc]];"ERBJUDA_ALTERNATIV
+GE_KONTROLLERAT_VAL
+
+SKA_VI_GÅ";
+6_reply_Kitchen_red;Timeline;;;6_reply_Kitchen_rod_[[abcd]];;
+7_Ending_green;Timeline;;"A: ""Det var gött med mat! Nu ska jag träffa Cleo vi ska spela i bandet, det blir kul för dig att lyssna på oss! vårt band är bäst!"" 
+
+B: ""Det gick ju bra ändå. Nu är jag redo för att repa med bandet, och jag får ju träffa Cleo också. Hon är med i bandet. Kom så går vi!"" 
+
+C: ""Jag klara ju detta även fast det inte blev som mitt schema. Nu är Cleo här kom så går vi till replokalen nu! Tar du min elgitarr så drar vi!""";7_Ending_gron_[[abc]];"BEKRÄFTA_FRAMSTEG
+SKAPA_TRYGGHET";
+7_Ending_yellow;Timeline;;"A: ""Jag går nu. Jag vill bara till bandet."" 
+
+B:  ""Jag vill inte prata mer. Jag går till replokalen."" 
+
+C: "" Du kan plocka undan maten, jag hinner inte äta mer nu. Nu står Cleo och väntar på mig.  ";7_Ending_gul_[[abc]];FÖRTYDLIGA_PLAN;
+7_Ending_red;Timeline;;"A: ""JÄVLA IDIOT!!  FÖRSVINN! DU KAN INGET! JAG KOMMER RINGA CHEFEN SÅ DU INTE FÅR JOBBA HÄR!  
+
+B: ""UT UR MIN LÄGENHET FÖR HELVETE! DU BESTÄMMER INTE ÖVER MIG! JAG SKA FLYTTA HÄR IFRÅN! JAG KLARAR MIG SJÄLV! UUUUUT (Skriker ut länge) 
+
+C: ""JÄVLA IDIOT!  KAN DU INGENTING! JAG VILL INTE ATT DU JOBBAR MED MIG! UT FRÅN MIN LÄGENHET INNAN DET BLIR SYND OM DEJ! ";7_Ending_rod_[[abc]];"SKYDDA_SITUATIONEN
+SÄTTA_LUGN_GRÄNS
+IGNORERA_PROVOKATION
+
+SKA_VI_GÅ
+
+KONFRONTERA";
+8_End_Alarm;Timeline;;;End-Alarm;;
+;;;;;;
+Bark;Timeline;"Olle
+
+";"GRÖN
+Vad gör du?
+Varför säger du inget?
+Snart kommer Cleo, min tjej
+GUL
+Varför står du bara där?
+Ska du hjälpa mig eller?
+Ska du hjälpa mig eller, hallå?
+RÖD
+Hallå? Hallå!
+Hjälp mig då!
+Vad ska jag göra?!";Bark_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Apartment;Timeline;Olle;"Jag tycker tavlorna är fina / Mm tack / 
+Jag vill inte prata om lägenheten nu / Sluta titta på mina grejer!
+Rör inte mina saker! / Sluta prata om lägenheten!";Generic_Apartment_[arousal:gron|gul|rod]_[[ab]];;
+Generic_Cleo;Timeline;Olle;"Cleo är snäll / Jag känner henne / Vi träffades förut
+Jag vill inte prata om Cleo / Inte nu / Sluta fråga om henne
+Jag vill inte prata om henne mer! / Nej inga frågor om Cleo! / Nej jag blir arg";Generic_Cleo_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Band;Timeline;Olle;"Jag gillar gitarr / Vi har många I bandet / Vi spelar ibland / 
+Jag vill inte prata om bandet / Inte om instrument nu / Nej sluta nu
+Jag vill inte höra det! / Jag blir arg nu! / Sluta prata om bandet!";Generic_Band_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Music;Timeline;Olle;"Jag gillar musik / Jag lyssnar ofta / 
+Sluta fråga om musik / Nej inte nu
+Jag vill inte! / Nej sluta prata om låtar!";Generic_Music_[arousal:gron|gul|rod]_[[ab]];;
+Generic_Lego;Timeline;Olle;"Jag kan bygga sen / Jag älskar lego / Det är kul att bygga /
+Orkar inte! / Nej jag vill inte bygga / Sluta om prata om lego nu
+Nej jag vill inte! / Jag blir arg nu! / Sluta prata om lego!";Generic_Lego_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Beck;Timeline;Olle;"Ja jag har sett Beck / Filmerna är bra /
+Jag vill inte prata om Beck / Inte nu
+Jag sa nej! / Sluta! Jag vill inte prata om Beck!";Generic_Beck_[arousal:gron|gul|rod]_[[ab]];;
+Generic_Collage;Timeline;Olle;"Cleo hade rosa hår där / Det är mitt band / Vi spelade på scen
+Jag vill inte prata om bilderna / Lägg av nu / Sluta kolla på bilderna
+Rör inte mina bilder! / Jag vill inte! / Sluta prata om collaget!";Generic_Collage_[arousal:gron|gul|rod]_[[abc]];;
+Generic_DVD;Timeline;Olle;"Ikväll ska jag titta på film / Jag har tittat på alla dessa filmer flera gånger / När vi kommer hem ska jag titta på film
+Rör inte mina filmer / Någon har ändrat bland mina filmer, det står fel / Ingen får röra min DVD-samling
+Mina filmer är förstörda! / Jag vill bara se film! Gå bort! / Du får inte röra mina saker! De ska stå rätt!";Generic_DVD_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Poster;Timeline;Olle;"Jag gillar mina planscher / Ja det är rock / 
+Det räcker nu / Nej inte om planscherna nu / 
+Gå bort från väggen! / Sluta prata om planscherna nu!";Generic_Poster_[arousal:gron|gul|rod]_[[ab]];;
+Generic_Stresstermometer;Timeline;Olle;Den är lite gul/ Jag mår lite stressat / Det går bra / Jag vill inte prata om den / Sluta prata om termometern / Sluta prata om stressen / Jag vill inte prata om stress / Nej sluta nu! / Sluta prata om termometern nu!;Generic_Stresstermometer_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Hair;Timeline;Olle;"Frisören gjorde det bra / Jag gillar rött hår / Jag tycker jag har snygg färg
+Jag vill inte visa / Inte om det nu / Sluta prata om hår 
+Jag blir arg nu / Sluta! / Sluta prata om hår!";Generic_Hair_[arousal:gron|gul|rod]_[[abc]];;
+Generic_Compliment;Timeline;Olle;Mm / Tack tack / Hmm / Kanske / Okej.. / Mm…;Generic_Compliment_[arousal:gron|gul|rod]_[[ab]];;
+;;;;;;
+Insult;Timeline;Olle;"Allt är fel / Jag orkar inte mer / Nej nej nej
+Jävla personal / Jag orkar inte mer / Vafan
+Sluta gå! / Jävla idiotpersonal / Jävla idiot!";Insult_[arousal:gron|gul|rod]_[[abc]];;
+;;;;;;
+Greeting;Timeline;Olle;Hej / Hej hej / Hallå;Greeting_[arousal:gron|gul|rod]_[[ab]];;
+;;;;;;
+Irrelevant;Timeline;Olle;"Idag ska vi repa med bandet / *fniss* / Jag tror min mage vill ha mat
+Jag känner mig stressad/ Vad ska jag göra nu / Allt blir fel när det är en vikarie
+Jag har aldrig sett dig innan / Jävla personal / Det är kaos för mig nu";Irrelevant_[arousal:gron|gul|rod]_[[abc]];;
+;;;;;;
+ShowAlarm;Broadcast;;;ShowAlarmButton;;
+HideAlarm;Broadcast;;;HideAlarmButton;;
+FocusCamera_4s;LookAt;Olle;;"Camera;Duration:4;Layer:10";;
+ResetFocusCamera;LookAt;Olle;;"null;Layer:10";;
+MoveTo_Livingroom;MoveToPosition;Olle;;D_Livingroom;;
+MoveTo_Couch;MoveToPosition;Olle;;D_FrontOfCouch;;
+MoveTo_Kitchen;MoveToPosition;Olle;;D_Kitchen;;
+MoveTo_Guitar;MoveToPosition;Olle;;D_Guitar;;
+MoveTo_Entrance;MoveToPosition;Olle;;D_Entrance;;
+MoveTo_Cds;MoveToPosition;Olle;;D_FrontOfCds;;
+MoveTo_Camera;MoveToPosition;Olle;;D_FrontOfCamera;;
+Olle_TeleportHallway;Teleport;Olle;;D_Hallway;;
+Olle_TeleportPreEnding;Teleport;Olle;;D_OlleDuringMariaScene;;
+Player_TeleportPreEnding;Teleport;Camera;;D_PlayerDuringMariaScene;;
+Player_TeleportHallway;Teleport;Camera;;D_Entrance;;
+DisableTeleport;DisableTeleport;;;;;
+EnableTeleport;EnableTeleport;;;;;
+ShowStressmeter;Broadcast;;;ShowStressMeter;;
+HideStressmeter;Broadcast;;;HideStressMeter;;
+Olle_SitDown;AsyncAnimation;Olle;;"Olle_Sit;CrossFade";;
+Olle_SortCds;AsyncAnimation;Olle;;"Olle_CDs;CrossFade";;
+StopAllVoiceLines;StopAllVoiceLines;;;;;
+StopTimelines;StopTimelines;;;;;
+ClearQueue;ClearQueue;;;;;
+FadeOut_15;FadeOut;;;1,5;;
+FadeOut_2;FadeOut;;;2;;
+FadeOut_3;FadeOut;;;3;;
+FadeOut_4;FadeOut;;;4;;
+FadeOutSync_1;FadeOutSync;;;1;;
+FadeInSync_1;FadeInSync;;;1;;
+EndScenario;EndScenario;;;;;
+Pause_05;Pause;;;0,5;;
+Pause_1;Pause;;;1;;
+PreTalkPause;Pause;;;1,5;;
+LookForward;LookAt;Olle;;"OlleEyeDarting;Layer:20";;
+ResetLookForward;LookAt;Olle;;"null;Layer:20";;

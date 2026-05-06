@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/LoadingRoom.unity
+    guid: 4015ff4357f2ec040945bcf0bca07d7c
+  - enabled: 1
+    path: Assets/Scenes/Classroom.unity
+    guid: e9e0da26959e5d846bb654a06b2626b7
+  - enabled: 1
+    path: Assets/Scenes/GroupHome.unity
+    guid: ca60c5e2022d4884a9a825c725ecbc04
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 82476d00ba82f2a4b86650ca8068127d, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c401ed8d3ae24b74cb0bb89c7887d986, type: 2}
+  m_UseUCBPForAssetBundles: 0

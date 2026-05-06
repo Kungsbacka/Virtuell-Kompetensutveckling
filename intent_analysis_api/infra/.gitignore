@@ -1,0 +1,11 @@
+# Ignore parameter files with actual secrets
+# Keep the template/example files but not ones with real values
+*.local.json
+*.secrets.json
+
+# Ignore deployment logs
+*.log
+
+# Ignore any local test files
+test-*
+temp-*

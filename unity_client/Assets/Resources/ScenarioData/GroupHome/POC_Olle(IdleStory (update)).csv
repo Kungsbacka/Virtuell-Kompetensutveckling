@@ -1,0 +1,30 @@
+﻿Beat;GroupID;ExecutionLimit;Order;Condition;LookAt;Action_VoiceLineID;Action_AnimationID;Kommentar;Manuskript
+5;50;1;1;;Olle:Camera;;Start_hallway>ClearQueue;Orolig över ny person;"•	A: ""Vem är du?  Det är Kajsa som ska jobba med mig idag. Du ska inte vara här.""
+•	B: "" Vem är du? Vart är Kajsa? Hon ska jobba med mig idag! Gå!
+•	C:  ”Vem är du?  Det är Kajsa som ska jobba med mig. Inte du. "" "
+;;;;;;;;;
+10;100;1;1;;Olle:Camera;;1_Entrance>ClearQueue;;
+10;100;1;2;;;;"MoveTo_Guitar;LookForward>ResetLookForward";;
+10;101;;1;;Olle:Camera;;Bark;;
+;;;;;;;;;
+20;200;1;1;;Olle:Camera;;2_Hallway>ClearQueue;;
+20;200;1;2;;;;"MoveTo_Livingroom;LookForward>ResetLookForward";;
+20;201;;1;;Olle:Camera;;Bark;;
+;;;;;;;;;
+25;250;1;1;;Olle:Camera;;3_LivingRoom>ClearQueue;;
+;;;;;;;;;
+30;300;1;1;;Olle:Camera;;3_reply_LivingRoom>ClearQueue;;
+30;300;1;2;Olle<34;;;"LookForward;MoveTo_Couch>Olle_SitDown;Pause_1>ResetLookForward";;
+30;300;1;2;Olle>66;;;"LookForward;MoveTo_Cds>Olle_SortCds;Pause_1>ResetLookForward";;
+30;301;;1;;Olle:Camera;;Bark;;
+;;;;;;;;;
+40;400;1;1;;Olle:Camera;;4_LivingRoom>ClearQueue;;
+40;400;1;2;;;;"MoveTo_Kitchen;LookForward>ResetLookForward";;
+40;401;;1;;Olle:Camera;;Bark;;
+;;;;;;;;;
+50;500;1;1;;Olle:Camera;;5_Kitchen>ClearQueue;;
+;;;;;;;;;
+60;600;1;1;;Olle:Camera;;6_Kitchen>ClearQueue;;
+;;;;;;;;;
+70;700;1;1;;;;"MoveTo_Kitchen;LookForward>ResetLookForward";;
+70;700;1;2;;;;7_Ending;;

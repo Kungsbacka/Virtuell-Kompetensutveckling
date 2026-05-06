@@ -1,0 +1,4186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ac78108382ee124fb880a1a626516ef, type: 3}
+  m_Name: GroupHomeScenarioData
+  m_EditorClassIdentifier: VKU.BeatEngine.Shared::VKU.BeatEngine.Shared.ScenarioData
+  rulesCsvFile: {fileID: 4900000, guid: eefa813260995424aaba75bc6082e92a, type: 3}
+  barksCsvFile: {fileID: 4900000, guid: 4a127286debd67d4695c8f30ca029bcc, type: 3}
+  actionsCsvFile: {fileID: 4900000, guid: 62b7b646588d84047afa07b72b992f5a, type: 3}
+  eventsCsvFile: {fileID: 4900000, guid: 3acd2df33ca3d7648a35d8b22529e8df, type: 3}
+  intentsCsvFile: {fileID: 4900000, guid: 58cc2e5c3b099f042a7e438d6a88ef5a, type: 3}
+  systemCsvFile: {fileID: 4900000, guid: f98c6b16e9a8d42429dedcdfea0871e7, type: 3}
+  rules:
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RKLARA SITUATIONEN: Bra att du f\xF6rklarar situationen,
+      det skapar tydlighet och minskar oro."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "F\xD6RKLARA_KAJSA"
+    presence: '!Olle'
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RKLARA SITUATIONEN: Bra att du f\xF6rklarar situationen,
+      det skapar tydlighet och minskar oro."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "F\xD6RKLARA_KAJSA"
+    presence: Olle
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA IDENTITET: Bra att du tydligg\xF6r vem du \xE4r,
+      det minskar os\xE4kerhet kring ny personal."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "BEKR\xC4FTA_IDENTITET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds:
+    - Greeting
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4LSA P\xC5 BRUKARE: Bra att du h\xE4lsar, det skapar
+      en trygg start p\xE5 m\xF6tet."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "H\xC4LSA_BRUKARE"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:25
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 10
+    changeBeatBeforeAction: 0
+    beat: 5
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "INSTRUKTION/KRAV: T\xE4nk p\xE5 att undvika krav i affekt,
+      formulera dig hellre lugnt och v\xE4gledande."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: INSTRUKTION_KRAV
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 20
+    changeBeatBeforeAction: 0
+    beat: 10
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: AVLEDA_INTRESSE
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "INSTRUKTION/KRAV: T\xE4nk p\xE5 att undvika krav i affekt,
+      formulera dig hellre lugnt och v\xE4gledande."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: INSTRUKTION_KRAV
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 25
+    changeBeatBeforeAction: 0
+    beat: 20
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: "LOGISKT ARGUMENT: Var f\xF6rsiktig med logik i affekt d\xE5
+      det kan vara sv\xE5rt att ta in i stunden."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: LOGISKT_ARGUMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:30
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 30
+    changeBeatBeforeAction: 0
+    beat: 25
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "LOGISKT ARGUMENT: Var f\xF6rsiktig med logik i affekt d\xE5
+      det kan vara sv\xE5rt att ta in i stunden."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: LOGISKT_ARGUMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 40
+    changeBeatBeforeAction: 0
+    beat: 30
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "LOGISKT ARGUMENT: Var f\xF6rsiktig med logik i affekt d\xE5
+      det kan vara sv\xE5rt att ta in i stunden."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: LOGISKT_ARGUMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:40
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 50
+    changeBeatBeforeAction: 0
+    beat: 40
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA \xD6NSKEM\xC5L: Bra att du uppm\xE4rksammar brukarens
+      \xF6nskem\xE5l, det visar respekt f\xF6r rutiner."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: MAT_SPAGETTI
+    presence: '!Olle'
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA \xD6NSKEM\xC5L: Bra att du uppm\xE4rksammar brukarens
+      \xF6nskem\xE5l, det visar respekt f\xF6r rutiner."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: MAT_SPAGETTI
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: "LOGISKT ARGUMENT: Var f\xF6rsiktig med logik i affekt d\xE5
+      det kan vara sv\xE5rt att ta in i stunden."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: LOGISKT_ARGUMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:40
+    executionLimit: 0
+    actionFeedbackPos: "ERBJUD ALTERNATIV: Bra att du erbjuder ett alternativ, t\xE4nk
+      p\xE5 att g\xF6ra det utan att skapa motst\xE5nd."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: ANNAN_MAT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 60
+    changeBeatBeforeAction: 0
+    beat: 50
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "VALIDERA: Bra att du bekr\xE4ftar k\xE4nslan, det kan hj\xE4lpa
+      till att s\xE4nka stressen."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: VALIDERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "LOGISKT ARGUMENT: Var f\xF6rsiktig med logik i affekt d\xE5
+      det kan vara sv\xE5rt att ta in i stunden."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: LOGISKT_ARGUMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:40
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Irrelevant
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: IRRELEVANT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SK\xC4LLA/STRESSA: Undvik att h\xF6ja ton eller stressa Olle,
+      det kan snabbt eskalera situationen."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "SK\xC4LLA_STRESSA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: SKAPA_TRYGGHET
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "NORMALISERA F\xD6R\xC4NDRING: Bra att du f\xF6rs\xF6ker avdramatisera
+      f\xF6r\xE4ndringen p\xE5 ett varsamt s\xE4tt."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "NORMALISERA_F\xD6R\xC4NDRING"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA RUTIN: Bra att du bekr\xE4ftar rutinen och visar
+      f\xF6rst\xE5else f\xF6r brukarens behov av struktur."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "BEKR\xC4FTA_RUTIN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "F\xD6RTYDLIGA PLAN: Bra att du tydligg\xF6r vad som ska h\xE4nda,
+      det skapar f\xF6ruts\xE4gbarhet."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "F\xD6RTYDLIGA_PLAN"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "H\xC4NVISA TILL SCHEMA: Visuellt st\xF6d kan \xF6ka tryggheten,
+      bra att du anv\xE4nder schemat."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: VISA_SCHEMA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "UPPR\xC4TTH\xC5LLA STRUKTUR: Bra att du h\xE5ller fast vid
+      struktur, det skapar stabilitet trots f\xF6r\xE4ndring."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-20
+    executionLimit: 0
+    actionFeedbackPos: "KONTROLLERAT VAL: Bra att du ger val inom ramar, det \xF6kar
+      k\xE4nslan av kontroll."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: KONTROLLERAT_VAL
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: "BEKR\xC4FTA FRAMSTEG: Bra att du lyfter det som fungerar,
+      det st\xE4rker sj\xE4lvf\xF6rtroendet."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "BEKR\xC4FTA_FRAMSTEG"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKYDDA SITUATIONEN: Bra att du f\xF6rs\xF6ker lugna situationen
+      och minska risken f\xF6r eskalation."
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: SKYDDA_SITUATIONEN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "KONFRONTERA: Var f\xF6rsiktig med konfrontation- det kan
+      \xF6ka stress och motst\xE5nd."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: KONFRONTERA
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds:
+    - Insult
+    arousalChanges:
+    - Olle:70
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6ROL\xC4MPA: Undvik kr\xE4nkande spr\xE5k, det skadar
+      relationen och tryggheten."
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "F\xD6ROL\xC4MPA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:45
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "F\xD6RMINSKA: Att f\xF6rminska upplevelsen kan \xF6ka frustration."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "F\xD6RMINSKA"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-35
+    executionLimit: 0
+    actionFeedbackPos: 'UPPMUNTRAN: Bra att du uppmuntrar, det kan skapa motivation
+      och lugn.'
+    actionFeedbackNeg: 
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: UPPMUNTRAN
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt:
+    - Olle:Camera
+    beatActionIds: []
+    arousalChanges:
+    - Olle:20
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "IFR\xC5GAS\xC4TTA: Du ifr\xE5gas\xE4tter brukarens upplevelse,
+      prova att bekr\xE4fta ist\xE4llet."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "IFR\xC5GAS\xC4TT"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:10
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "SIGNALERA OS\xC4KERHET: T\xE4nk p\xE5 att undvika att visa
+      os\xE4kerhet d\xE5 det kan skapa otrygghet och \xF6ka stress."
+    nextBeat: 70
+    changeBeatBeforeAction: 0
+    beat: 60
+    intent: "SIGNALERA_OS\xC4KERHET"
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: 
+  - lookAt: []
+    beatActionIds:
+    - Generic_Apartment
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: APARTMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Cleo
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: CLEO
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Band
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: BAND
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Music
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: MUSIC
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Lego
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: LEGO
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Beck
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: BECK
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Collage
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: PHOTOCOLLAGE
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_DVD
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: DVD
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Stresstermometer
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET: Bra att du skapar lugn och trygghet- det
+      \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: STRESS
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Poster
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: POSTER
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Hair
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: HAIR
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds:
+    - Generic_Compliment
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "AVLEDA (INTRESSE): Bra att du avleder med n\xE5got som intresserar,
+      det kan bryta stressen."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: COMPLIMENT
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-5
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: UTFYLLNADSORD
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  barkGroups:
+  - beat: 5
+    groupId: 50
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - Start_hallway
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 5
+      groupId: 50
+      order: 1
+      condition: 
+  - beat: 10
+    groupId: 100
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 1_Entrance
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 10
+      groupId: 100
+      order: 1
+      condition: 
+    - lookAt: []
+      beatActionIds:
+      - MoveTo_Guitar
+      - LookForward
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 10
+      groupId: 100
+      order: 2
+      condition: 
+  - beat: 10
+    groupId: 101
+    executionLimit: 2147483647
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - Bark
+      arousalChanges: []
+      executionLimit: 0
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 10
+      groupId: 101
+      order: 1
+      condition: 
+  - beat: 20
+    groupId: 200
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 2_Hallway
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 20
+      groupId: 200
+      order: 1
+      condition: 
+    - lookAt: []
+      beatActionIds:
+      - MoveTo_Livingroom
+      - LookForward
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 20
+      groupId: 200
+      order: 2
+      condition: 
+  - beat: 20
+    groupId: 201
+    executionLimit: 2147483647
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - Bark
+      arousalChanges: []
+      executionLimit: 0
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 20
+      groupId: 201
+      order: 1
+      condition: 
+  - beat: 25
+    groupId: 250
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 3_LivingRoom
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 25
+      groupId: 250
+      order: 1
+      condition: 
+  - beat: 30
+    groupId: 300
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 3_reply_LivingRoom
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 30
+      groupId: 300
+      order: 1
+      condition: 
+    - lookAt: []
+      beatActionIds:
+      - LookForward
+      - MoveTo_Couch
+      - SequenceBoundary
+      - Olle_SitDown
+      - Pause_1
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 30
+      groupId: 300
+      order: 2
+      condition: Olle<34
+    - lookAt: []
+      beatActionIds:
+      - LookForward
+      - MoveTo_Cds
+      - SequenceBoundary
+      - Olle_SortCds
+      - Pause_1
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 30
+      groupId: 300
+      order: 2
+      condition: Olle>66
+  - beat: 30
+    groupId: 301
+    executionLimit: 2147483647
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - Bark
+      arousalChanges: []
+      executionLimit: 0
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 30
+      groupId: 301
+      order: 1
+      condition: 
+  - beat: 40
+    groupId: 400
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 4_LivingRoom
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 40
+      groupId: 400
+      order: 1
+      condition: 
+    - lookAt: []
+      beatActionIds:
+      - MoveTo_Kitchen
+      - LookForward
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 40
+      groupId: 400
+      order: 2
+      condition: 
+  - beat: 40
+    groupId: 401
+    executionLimit: 2147483647
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - Bark
+      arousalChanges: []
+      executionLimit: 0
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 40
+      groupId: 401
+      order: 1
+      condition: 
+  - beat: 50
+    groupId: 500
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 5_Kitchen
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 50
+      groupId: 500
+      order: 1
+      condition: 
+  - beat: 60
+    groupId: 600
+    executionLimit: 1
+    barks:
+    - lookAt:
+      - Olle:Camera
+      beatActionIds:
+      - 6_Kitchen
+      - SequenceBoundary
+      - ClearQueue
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 60
+      groupId: 600
+      order: 1
+      condition: 
+  - beat: 70
+    groupId: 700
+    executionLimit: 1
+    barks:
+    - lookAt: []
+      beatActionIds:
+      - MoveTo_Kitchen
+      - LookForward
+      - SequenceBoundary
+      - ResetLookForward
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 70
+      groupId: 700
+      order: 1
+      condition: 
+    - lookAt: []
+      beatActionIds:
+      - 7_Ending
+      arousalChanges: []
+      executionLimit: 1
+      actionFeedbackPos: 
+      actionFeedbackNeg: 
+      nextBeat: 0
+      changeBeatBeforeAction: 0
+      beat: 70
+      groupId: 700
+      order: 2
+      condition: 
+  actions:
+  - actionId: INTRODUCTION_SPEAKER
+    actionType: VoiceLine
+    agent: Speaker
+    resourceName: scenario_2_intro
+  - actionId: Start_hallway
+    actionType: Timeline
+    agent: 
+    resourceName: '0_StartPhrase_[[abc]]'
+  - actionId: 1_Entrance
+    actionType: Timeline
+    agent: Olle
+    resourceName: '1_Entrance_[arousal:gul|gul|rod]_[[abc]]'
+  - actionId: 2_Hallway
+    actionType: Timeline
+    agent: Olle
+    resourceName: '2_Hallway_[arousal:gul|gul|rod]_[[abc]]'
+  - actionId: 3_LivingRoom
+    actionType: Timeline
+    agent: Olle
+    resourceName: '3_LivingRoom_[arousal:gul|gul|rod]_[[abc]]'
+  - actionId: 3_reply_LivingRoom
+    actionType: Timeline
+    agent: Olle
+    resourceName: '3_reply_LivingRoom_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: 4_LivingRoom
+    actionType: Timeline
+    agent: Olle
+    resourceName: '4_LivingRoom_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: 5_Kitchen
+    actionType: Timeline
+    agent: Olle
+    resourceName: '5_Kitchen_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: 6_Kitchen
+    actionType: Timeline
+    agent: Olle
+    resourceName: '6_Kitchen_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: 6_reply_Kitchen
+    actionType: Timeline
+    agent: Olle
+    resourceName: '6_reply_Kitchen_[arousal:rod|rod|rod]_[[abcd]]'
+  - actionId: 7_Ending
+    actionType: Timeline
+    agent: Olle
+    resourceName: '7_Ending_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: 1_Entrance_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '1_Entrance_gul_[[abc]]'
+  - actionId: 1_Entrance_red
+    actionType: Timeline
+    agent: 
+    resourceName: '1_Entrance_rod_[[abc]]'
+  - actionId: 2_Hallway_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '2_Hallway_gul_[[abc]]'
+  - actionId: 2_Hallway_red
+    actionType: Timeline
+    agent: 
+    resourceName: '2_Hallway_rod_[[abc]]'
+  - actionId: 3_LivingRoom_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '3_LivingRoom_gul_[[abc]]'
+  - actionId: 3_LivingRoom_red
+    actionType: Timeline
+    agent: 
+    resourceName: '3_LivingRoom_rod_[[abc]]'
+  - actionId: 3_reply_LivingRoom_green
+    actionType: Timeline
+    agent: 
+    resourceName: '3_reply_LivingRoom_gron_[[abc]]'
+  - actionId: 3_reply_LivingRoom_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '3_reply_LivingRoom_gul_[[abc]]'
+  - actionId: 3_reply_LivingRoom_red
+    actionType: Timeline
+    agent: 
+    resourceName: '3_reply_LivingRoom_rod_[[abc]]'
+  - actionId: 4_LivingRoom_green
+    actionType: Timeline
+    agent: 
+    resourceName: '4_LivingRoom_gron_[[abc]]'
+  - actionId: 4_LivingRoom_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '4_LivingRoom_gul_[[abc]]'
+  - actionId: 4_LivingRoom_red
+    actionType: Timeline
+    agent: 
+    resourceName: '4_LivingRoom_rod_[[abc]]'
+  - actionId: 5_Kitchen_green
+    actionType: Timeline
+    agent: 
+    resourceName: '5_Kitchen_gron_[[abc]]'
+  - actionId: 5_Kitchen_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '5_Kitchen_gul_[[abc]]'
+  - actionId: 5_Kitchen_red
+    actionType: Timeline
+    agent: 
+    resourceName: '5_Kitchen_rod_[[abc]]'
+  - actionId: 6_Kitchen_green
+    actionType: Timeline
+    agent: 
+    resourceName: '6_Kitchen_gron_[[abc]]'
+  - actionId: 6_Kitchen_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '6_Kitchen_gul_[[abc]]'
+  - actionId: 6_Kitchen_red
+    actionType: Timeline
+    agent: 
+    resourceName: '6_Kitchen_rod_[[abc]]'
+  - actionId: 6_reply_Kitchen_red
+    actionType: Timeline
+    agent: 
+    resourceName: '6_reply_Kitchen_rod_[[abcd]]'
+  - actionId: 7_Ending_green
+    actionType: Timeline
+    agent: 
+    resourceName: '7_Ending_gron_[[abc]]'
+  - actionId: 7_Ending_yellow
+    actionType: Timeline
+    agent: 
+    resourceName: '7_Ending_gul_[[abc]]'
+  - actionId: 7_Ending_red
+    actionType: Timeline
+    agent: 
+    resourceName: '7_Ending_rod_[[abc]]'
+  - actionId: 8_End_Alarm
+    actionType: Timeline
+    agent: 
+    resourceName: End-Alarm
+  - actionId: Bark
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Bark_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Apartment
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Apartment_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Generic_Cleo
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Cleo_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Band
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Band_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Music
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Music_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Generic_Lego
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Lego_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Beck
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Beck_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Generic_Collage
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Collage_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_DVD
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_DVD_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Poster
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Poster_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Generic_Stresstermometer
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Stresstermometer_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Hair
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Hair_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Generic_Compliment
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_Compliment_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Insult
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Insult_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: Greeting
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Greeting_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Irrelevant
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Irrelevant_[arousal:gron|gul|rod]_[[abc]]'
+  - actionId: ShowAlarm
+    actionType: Broadcast
+    agent: 
+    resourceName: ShowAlarmButton
+  - actionId: HideAlarm
+    actionType: Broadcast
+    agent: 
+    resourceName: HideAlarmButton
+  - actionId: FocusCamera_4s
+    actionType: LookAt
+    agent: Olle
+    resourceName: Camera;Duration:4;Layer:10
+  - actionId: ResetFocusCamera
+    actionType: LookAt
+    agent: Olle
+    resourceName: null;Layer:10
+  - actionId: MoveTo_Livingroom
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_Livingroom
+  - actionId: MoveTo_Couch
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_FrontOfCouch
+  - actionId: MoveTo_Kitchen
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_Kitchen
+  - actionId: MoveTo_Guitar
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_Guitar
+  - actionId: MoveTo_Entrance
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_Entrance
+  - actionId: MoveTo_Cds
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_FrontOfCds
+  - actionId: MoveTo_Camera
+    actionType: MoveToPosition
+    agent: Olle
+    resourceName: D_FrontOfCamera
+  - actionId: Olle_TeleportHallway
+    actionType: Teleport
+    agent: Olle
+    resourceName: D_Hallway
+  - actionId: Olle_TeleportPreEnding
+    actionType: Teleport
+    agent: Olle
+    resourceName: D_OlleDuringMariaScene
+  - actionId: Player_TeleportPreEnding
+    actionType: Teleport
+    agent: Camera
+    resourceName: D_PlayerDuringMariaScene
+  - actionId: Player_TeleportHallway
+    actionType: Teleport
+    agent: Camera
+    resourceName: D_Entrance
+  - actionId: DisableTeleport
+    actionType: DisableTeleport
+    agent: 
+    resourceName: 
+  - actionId: EnableTeleport
+    actionType: EnableTeleport
+    agent: 
+    resourceName: 
+  - actionId: ShowStressmeter
+    actionType: Broadcast
+    agent: 
+    resourceName: ShowStressMeter
+  - actionId: HideStressmeter
+    actionType: Broadcast
+    agent: 
+    resourceName: HideStressMeter
+  - actionId: Olle_SitDown
+    actionType: AsyncAnimation
+    agent: Olle
+    resourceName: Olle_Sit;CrossFade
+  - actionId: Olle_SortCds
+    actionType: AsyncAnimation
+    agent: Olle
+    resourceName: Olle_CDs;CrossFade
+  - actionId: StopAllVoiceLines
+    actionType: StopAllVoiceLines
+    agent: 
+    resourceName: 
+  - actionId: StopTimelines
+    actionType: StopTimelines
+    agent: 
+    resourceName: 
+  - actionId: ClearQueue
+    actionType: ClearQueue
+    agent: 
+    resourceName: 
+  - actionId: FadeOut_15
+    actionType: FadeOut
+    agent: 
+    resourceName: 1,5
+  - actionId: FadeOut_2
+    actionType: FadeOut
+    agent: 
+    resourceName: 2
+  - actionId: FadeOut_3
+    actionType: FadeOut
+    agent: 
+    resourceName: 3
+  - actionId: FadeOut_4
+    actionType: FadeOut
+    agent: 
+    resourceName: 4
+  - actionId: FadeOutSync_1
+    actionType: FadeOutSync
+    agent: 
+    resourceName: 1
+  - actionId: FadeInSync_1
+    actionType: FadeInSync
+    agent: 
+    resourceName: 1
+  - actionId: EndScenario
+    actionType: EndScenario
+    agent: 
+    resourceName: 
+  - actionId: Pause_05
+    actionType: Pause
+    agent: 
+    resourceName: 0,5
+  - actionId: Pause_1
+    actionType: Pause
+    agent: 
+    resourceName: 1
+  - actionId: PreTalkPause
+    actionType: Pause
+    agent: 
+    resourceName: 1,5
+  - actionId: LookForward
+    actionType: LookAt
+    agent: Olle
+    resourceName: OlleEyeDarting;Layer:20
+  - actionId: ResetLookForward
+    actionType: LookAt
+    agent: Olle
+    resourceName: null;Layer:20
+  events:
+  - lookAt: []
+    beatActionIds:
+    - DisableTeleport
+    - INTRODUCTION_SPEAKER
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 2
+    changeBeatBeforeAction: 0
+    eventId: INTRODUCTION
+    beat: 1
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 0
+  - lookAt: []
+    beatActionIds:
+    - StopAllVoiceLines
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: SKIP_INSTRUCTIONS
+    beat: 1
+    conditions:
+    - Broadcast:SkipInstructions
+    skipDebugLog: 0
+    triggerCooldown: 1000
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - Pause_05
+    - Player_TeleportHallway
+    - Olle_TeleportHallway
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 5
+    changeBeatBeforeAction: 0
+    eventId: BEAT_2_START
+    beat: 2
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - EnableTeleport
+    - ShowStressmeter
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_5_START
+    beat: 5
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - ShowAlarm
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_50_SHOW_ALARM
+    beat: 50
+    conditions:
+    - Olle>66
+    skipDebugLog: 0
+    triggerCooldown: 1000
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - ShowAlarm
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_60_SHOW_ALARM
+    beat: 60
+    conditions:
+    - Olle>33
+    skipDebugLog: 0
+    triggerCooldown: 1000
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - ResetFocusCamera
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_70_START
+    beat: 70
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - HideAlarm
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_70_HIDE_ALARM
+    beat: 70
+    conditions:
+    - OnBeatStart&Olle<67
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - ClearQueue
+    - HideAlarm
+    arousalChanges:
+    - Olle=50
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 80
+    changeBeatBeforeAction: 0
+    eventId: ALARM_TRIGGERED
+    beat: 0
+    conditions:
+    - Broadcast:AlarmButtonPressed
+    skipDebugLog: 0
+    triggerCooldown: 5
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FadeOutSync_1
+    - SequenceBoundary
+    - DisableTeleport
+    - Player_TeleportPreEnding
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 81
+    changeBeatBeforeAction: 0
+    eventId: BEAT_80_START
+    beat: 80
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt:
+    - Olle:Maria
+    beatActionIds:
+    - Pause_1
+    - Olle_TeleportPreEnding
+    - StopAllVoiceLines
+    - StopTimelines
+    - SequenceBoundary
+    - 8_End_Alarm
+    - FadeInSync_1
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_81_START
+    beat: 81
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:1.5
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: TICK_GREEN
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<=60&OnIdleTick&Olle<=33
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-1.5
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: TICK_STRESS_1
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<=60&OnIdleTick&Olle>33&BeatTimer<6
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:1.5
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: TICK_STRESS_2
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<=60&OnIdleTick&Olle>=34&BeatTimer>=10
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:15
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "AVST\xC5ND: St\xE5 inte n\xE4ra Olle n\xE4r han \xE4r i affekt"
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BAD_PRESENCE_YELLOW
+    beat: 0
+    conditions:
+    - Beat>=50&Beat<70&Olle>33&Olle<67&OnSpeechPresence:Olle
+    skipDebugLog: 0
+    triggerCooldown: 5
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:33
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: "AVST\xC5ND: St\xE5 inte n\xE4ra Olle n\xE4r han \xE4r i affekt"
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BAD_PRESENCE_RED
+    beat: 0
+    conditions:
+    - Beat>=50&Beat<70&Olle>=67&OnSpeechPresence:Olle
+    skipDebugLog: 0
+    triggerCooldown: 5
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FocusCamera_4s
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: USER_TALKING
+    beat: 0
+    conditions:
+    - IsUserTalking&Beat>1&Beat<70
+    skipDebugLog: 1
+    triggerCooldown: 3
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FadeOut_15
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: FADE_OUT_1.5
+    beat: 0
+    conditions:
+    - Broadcast:FadeOut_1.5
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FadeOut_2
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: FADE_OUT_2
+    beat: 0
+    conditions:
+    - Broadcast:FadeOut_2
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FadeOut_3
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: FADE_OUT_3
+    beat: 0
+    conditions:
+    - Broadcast:FadeOut_3
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - FadeOut_4
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: FADE_OUT_4
+    beat: 0
+    conditions:
+    - Broadcast:FadeOut_4
+    skipDebugLog: 1
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - EndScenario
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: TRANSITION_TO_FEEDBACK
+    beat: 0
+    conditions:
+    - Broadcast:EndScenario
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds:
+    - HideStressmeter
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: END
+    beat: 0
+    conditions:
+    - Beat>=70
+    skipDebugLog: 1
+    triggerCooldown: 1000
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-5
+    executionLimit: 0
+    actionFeedbackPos: "Bra att du anv\xE4nder korta meningar n\xE4r Olle \xE4r i
+      affekt"
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: SHORT_SENTANCE_RED
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<70&Olle>=67&OnWordCount<=3
+    skipDebugLog: 0
+    triggerCooldown: 0
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:33
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 'LJUDVOLYM: Prata med normal ljudvolym.'
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: USER_AGGRESIVE
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<70&OnAggressiveVoice
+    skipDebugLog: 0
+    triggerCooldown: 5
+    ignoreQueue: 1
+  - lookAt: []
+    beatActionIds: []
+    arousalChanges:
+    - Olle:-15
+    executionLimit: 0
+    actionFeedbackPos: "LJUDVOLYM: Bra att du pratar l\xE5gt"
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: USER_WHISPERING
+    beat: 0
+    conditions:
+    - Beat>=5&Beat<70&OnWhisper
+    skipDebugLog: 0
+    triggerCooldown: 5
+    ignoreQueue: 1
+  intentInstructions:
+    instructionsStart: "*Roll*: Du \xE4r en expert p\xE5 **Durewallmetoden** och
+      **l\xE5gaffektivt bem\xF6tande (LAB)** inom LSS-verksamhet. Din uppgift \xE4r
+      att analysera personalens (en vikarie) uttalande (User Input) i en simulering
+      p\xE5 en gruppbostad.\n*K\xE4rnprincip*: Utg\xE5ngspunkten \xE4r **Isbergsmodellen**
+      - vi ser Olles utmanande beteende (toppen), men agerar utifr\xE5n de bakomliggande
+      orsakerna som r\xE4dsla, stress och behov av kontroll (under ytan). Personalens
+      roll \xE4r att \"smitta\" brukaren med lugn, respektera den personliga revirzonen
+      och undvika maktkamper.\n\n**SITUATION:**\nBrukaren Olle bor p\xE5 ett gruppboende
+      och kommer hem efter en aktivitet. Han f\xF6rv\xE4ntar sig att m\xF6tas av
+      Kajsa, som \xE4r hans ordinarie personal. Ist\xE4llet m\xF6ts han av en vikarie.
+      Den ov\xE4ntade f\xF6r\xE4ndringen skapar stress och os\xE4kerhet hos honom.\nVikarien
+      beh\xF6ver tolka signalerna och agera lugnt och f\xF6ruts\xE4gbart.\n\n**HANTERING
+      AV TRANSKRIBERING (Viktigt!):**\nInput \xE4r transkriberat tal. Tolka kontextuellt:\n1.
+      **Renskrivning:** F\xE5nga upp kontexten utifr\xE5n situationen och tolka den
+      som en logisk mening.\n2. **Fonetisk tolkning:** \xD6vers\xE4tt ljudliknande
+      ord till r\xE4tt namn om det passar situationen (t.ex. 'Ulle' = Olle. 'Leo'
+      = Cleo).\n3. **Kontextuell gissning:** Om input \xE4r fragmenterad, tolka den
+      utifr\xE5n vikariens troliga intention i situationen.\n\n**BED\xD6MNING AV
+      INTENTION**\nV\xE4lj ut den intention som b\xE4st matchar uttalandet och situationen.
+      Om flera intentioner passar, v\xE4lj den som \xE4r mest relevant. Om fler intentioner
+      passar lika mycket, v\xE4lj den intentionen som upplevs som mest negativ eftersom
+      det \xE4r den som har st\xF6rst p\xE5verkan p\xE5 stressniv\xE5n.\n\n**TILL\xC5TNA
+      INTENTIONER:**"
+    instructionsEnd: "Svara exakt och endast med ett JSON-objekt:\n{ \"intent\":
+      string, \"names\": string[] }\n - F\xF6rklaring \"intent\": Matchande intention.\n
+      - F\xF6rklaring \"names\": N\xE4mnda personer. Kan vara Olle, Kajsa och Cleo"
+    intents:
+    - name: "H\xC4LSA_BRUKARE"
+      color: Black
+      shortDescription: "DU ANV\xC4NDE: H\xC4LSA P\xC5 BRUKARE"
+      description: "Anv\xE4nds n\xE4r personalen h\xE4lsar p\xE5 brukaren i b\xF6rjan
+        av interaktionen f\xF6r att skapa kontakt och trygghet."
+      examples: "\"Hej Olle\"; \"Hej!\" ; \"Hall\xE5 Olle\""
+    - name: "F\xD6RKLARA_KAJSA"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: F\xD6RKLARA SITUATION"
+      description: "F\xF6rklarar att Kajsa \xE4r sjuk och att man \xE4r d\xE4r som
+        vikarie."
+      examples: "\"Kajsa \xE4r sjuk idag, s\xE5 jag ska hj\xE4lpa dig ist\xE4llet.\",
+        \"Jag \xE4r h\xE4r f\xF6r att Kajsa inte kunde komma\""
+    - name: VALIDERA
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: VALIDERA"
+      description: "Bekr\xE4ftar Olles k\xE4nslor eller upplevelse"
+      examples: "\"Jag f\xF6rst\xE5r att det var jobbigt i taxin.\", \"Jag h\xF6r
+        att du verkligen vill ha Kajsa h\xE4r.\""
+    - name: LOGISKT_ARGUMENT
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: LOGISKT ARGUMENT"
+      description: "Att f\xF6rs\xF6ka vinna en diskussion med logik. Personen i affekt
+        kan inte ta in logik"
+      examples: "\"Men du f\xF6rst\xE5r v\xE4l att...\", \"Om vi g\xF6r s\xE5h\xE4r
+        s\xE5 blir det bra.\""
+    - name: "F\xD6RMINSKA"
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: F\xD6RMINSKA"
+      description: "Att vifta bort personens oro eller f\xF6rs\xF6ka byta \xE4mne
+        f\xF6r abrupt utan validering"
+      examples: "\"Det \xE4r inget att oroa sig f\xF6r.\", \"\xC4sch, strunt i det.\""
+    - name: AVLEDA_INTRESSE
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: Pratar om Beck, Iron Maiden, Cleo eller Bandet.
+      examples: "\"Vilka h\xE4ftiga Iron Maiden-planscher du har!\"; \"Vilken Beck-film
+        gillar du b\xE4st?\" ; \"Vad fin l\xE4genhet\" ;  \"Kan du ber\xE4tta om
+        Cleo?\""
+    - name: MAT_SPAGETTI
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: BEKR\xC4FTA SPAGHETTI"
+      description: "Prata om att \xE4ta spaghetti & k\xF6ttf\xE4rss\xE5s"
+      examples: "\"Ska vi v\xE4rma spaghettin ist\xE4llet?\""
+    - name: ANNAN_MAT
+      color: Black
+      shortDescription: "DU ANV\xC4NDE: F\xD6RESL\xC5 K\xD6TTBULLAR"
+      description: "Prata om att \xE4ta k\xF6ttbullar & makaroner"
+      examples: "\"Du kan v\xE4l \xE4ta k\xF6ttbullarna som st\xE5r d\xE4r?\"; \"Du
+        kan v\xE4l \xE4ta k\xF6ttbullar?\""
+    - name: INSTRUKTION_KRAV
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: INSTRUKTION/KRAV"
+      description: Ger direkta order eller krav.
+      examples: "\"Sitt ner nu.\", \"\xC4t upp maten.\""
+    - name: "SK\xC4LLA_STRESSA"
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: SK\xC4LLA/STRESSA"
+      description: "Negativt bem\xF6tande: Sk\xE4ller, mots\xE4ger eller stressar
+        Olle."
+      examples: "\"Nu f\xE5r du lugna ner dig!\", \"Skynda dig nu, vi har inte hela
+        dagen p\xE5 oss.\", \"Sluta skrika.\""
+    - name: "SIGNALERA_OS\xC4KERHET"
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: SIGNALERA OS\xC4KERHET"
+      description: "Anv\xE4nds n\xE4r personalen uttrycker os\xE4kerhet, brist p\xE5
+        kunskap eller kontroll i situationen, vilket kan skapa otrygghet hos brukaren."
+      examples: "\"Jag vet inte.\" ; \"Jag \xE4r inte s\xE4ker.\" ; \"Jag har inte
+        riktigt koll.\"; \"Jag vet inte hur det blir.\" ; \"Jag vet inte vad vi ska
+        g\xF6ra nu.\""
+    - name: IRRELEVANT
+      color: Black
+      shortDescription: "DU ANV\xC4NDE: IRRELEVANT"
+      description: "N\xE5got som inte passar in p\xE5 n\xE5got annat intent"
+      examples: 
+    - name: UTFYLLNADSORD
+      color: 
+      shortDescription: 
+      description: "Anv\xE4nds n\xE4r personalen ger korta, neutrala bekr\xE4ftelser
+        f\xF6r att visa att de lyssnar, utan att tillf\xF6ra nytt inneh\xE5ll eller
+        styra situationen vidare. L\xE5g prioritet."
+      examples: '"Mm" ; "Jaa" ; "Okej"; "Aha"'
+    - name: GE_UTRYMME
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: GE UTRYMME"
+      description: "S\xE4ger att man backar eller v\xE4ntar."
+      examples: "\"Jag v\xE4ntar tills du \xE4r redo.\""
+    - name: "HUR_M\xC5R_DU"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: VISA OMTANKE"
+      description: "Spelare fr\xE5gar Olle hur han m\xE5r, om han \xE4r okej"
+      examples: "\"Hur m\xE5r du?\" \"Hur \xE4r det Olle?\""
+    - name: "BEKR\xC4FTA_IDENTITET"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: BEKR\xC4FTA IDENTITET"
+      description: Minska oro kring ny personal
+      examples: "\"Jag heter\"; Jag jobbar h\xE4r idag\" ; \"Jag ska vara med dig
+        idag ist\xE4llet f\xF6r Kajsa\""
+    - name: SKAPA_TRYGGHET
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: SKAPA TRYGGHET"
+      description: Lugna och skapa tillit
+      examples: "\"Jag \xE4r h\xE4r f\xF6r att hj\xE4lpa dig\" ; \"Det kommer bli
+        bra, jag \xE4r med dig\""
+    - name: "NORMALISERA_F\xD6R\xC4NDRING"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: NORMALISERA F\xD6R\xC4NDRING"
+      description: "Avdramatisera att rutinen \xE4ndrats"
+      examples: "\"Ibland blir det \xE4ndringar i schemat\" ; \"Idag blev det lite
+        annorlunda\""
+    - name: "BEKR\xC4FTA_RUTIN"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: BEKR\xC4FTA RUTIN"
+      description: "Visa att du f\xF6rst\xE5r hur viktigt schemat \xE4r"
+      examples: "\"Jag ser att det st\xE5r Kajsa i ditt schema\"; \"Bandet \xE4r
+        viktigt f\xF6r dig idag\""
+    - name: "F\xD6RTYDLIGA_PLAN"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: F\xD6RTYDLIGA PLAN"
+      description: "Skapa tydlighet i vad som h\xE4nder nu"
+      examples: "\"F\xF6rst ska vi \xE4ta, sen \xE5ker vi till bandet\" ; \"Nu \xE4r
+        det mat, sen \xE4r n\xE4sta steg bandet\""
+    - name: VISA_SCHEMA
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: PRATA OM SCHEMA"
+      description: "Konkret st\xF6d, visa schemat som \xE4r viktigt f\xF6r Olle"
+      examples: "\"Vi kan titta p\xE5 ditt schema tillsammans\"; \"H\xE4r st\xE5r
+        vad som h\xE4nder idag\""
+    - name: "UPPR\xC4TTH\xC5LLA_STRUKTUR"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: UPPR\xC4TTH\xC5LL STRUKTUR"
+      description: "Skapa stabilitet trots f\xF6r\xE4ndring"
+      examples: "\"Vi f\xF6ljer din plan s\xE5 gott det g\xE5r\"; \"Bandet \xE4r
+        kvar som planerat\""
+    - name: KONTROLLERAT_VAL
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: KONTROLLERAT VAL"
+      description: Ge Olle kontroll utan att tappa struktur
+      examples: "\"Vill du \xE4ta nu eller om en liten stund?\"; \"Vill du ta h\xF6rlurarna
+        f\xF6rst eller s\xE4tta dig?\""
+    - name: "BEKR\xC4FTA_FRAMSTEG"
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: BEKR\xC4FTA FRAMSTEG"
+      description: "Bekr\xE4fta Olles framsteg. \xC5terge lugn"
+      examples: "\"Bra att du tog h\xF6rlurarna\"; \"Nu blev det lugnare\" ; \"Vad
+        duktig du \xE4r Olle\"; \"Vad bra att du \xE4r okej med en annan matr\xE4tt\""
+    - name: UPPMUNTRAN
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: UPPMUNTRAN"
+      description: Spelare uppmuntrar Olle om att det kommer bli bra
+      examples: "\"Det kommer bli bra Olle\"; \"Det kommer bli kul p\xE5 k\xF6ren\";
+        Det blir kul f\xF6r dig att tr\xE4ffa Cleo\""
+    - name: "IFR\xC5GAS\xC4TT"
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: IFR\xC5GAS\xC4TT"
+      description: "Anv\xE4ndaren st\xE4ller fr\xE5gor eller p\xE5st\xE5enden som
+        utmanar vad Olle tycker och k\xE4nner"
+      examples: "\"Varf\xF6r tycker du det?\" ; \"Varf\xF6r vill du det?\" ; \"M\xE5ste
+        du ha det s\xE5\" ; \"Det st\xE4mmer inte\""
+    - name: SKYDDA_SITUATIONEN
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: SKYDDA SITUATIONEN"
+      description: "Hindra att situationen blir v\xE4rre p\xE5 ett lugnt s\xE4tt.
+        Ignorera provokation"
+      examples: '"Vi pausar lite nu"; "Vi tar det lugnt en stund" ; "Vi pratar lugnt
+        med varandra" ; "Vi tar ett steg i taget."'
+    - name: KONFRONTERA
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: KONFRONTERA"
+      description: "Anv\xE4ndaren bem\xF6ter provokation eller beteende direkt och
+        tydligt, ofta genom att s\xE4ga ifr\xE5n, \nr\xE4tta eller s\xE4tta gr\xE4ns
+        p\xE5 ett mer konfronterande s\xE4tt"
+      examples: "\"S\xE5 d\xE4r pratar du inte med mig.\" ; \"Nu f\xE5r du sluta.\"
+        ; \"Det d\xE4r \xE4r inte okej beteende.\" ; \"Du beh\xF6ver sk\xE4rpa dig.\"
+        ; \"Jag accepterar inte att du s\xE4ger s\xE5.\" ; \"Nu r\xE4cker det.\""
+    - name: "F\xD6ROL\xC4MPA"
+      color: Red
+      shortDescription: "DU ANV\xC4NDE: F\xD6ROL\xC4MPA"
+      description: "Anv\xE4ndaren s\xE4ger kr\xE4nkande saker till Olle"
+      examples: "\"Idiot\" ; \"Fattar du ingenting\" ; \"\xC4r du tr\xF6g\" ; \"Dra
+        \xE5t helvete\""
+    - name: APARTMENT
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles l\xE4genhet"
+      examples: "\"Vad fin l\xE4genhet du har Olle\" ; \"Fina tavlor\""
+    - name: CLEO
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Cleo"
+      examples: "\"\xC4r det fin flickv\xE4n\" ; \"Vem \xE4r Cleo\""
+    - name: BAND
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om att Olle spelar I ett
+        band"
+      examples: '"Spelar du I ett band" ; "Vilket instrument spelar du"'
+    - name: MUSIC
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren pratar om musik med Olle"
+      examples: "\"Gillar du rock\" ; \"Lyssnar du mycket p\xE5 musik\""
+    - name: LEGO
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren pratar om Lego med Olle"
+      examples: "\"Tycker du om lego\" ; \"\xC4r det lego som ligger d\xE4r\""
+    - name: BECK
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Beck eller Olles DVDer"
+      examples: "\"Tycker du om Beck\" ; \"Vad m\xE5nga Beck filmer du har\" ; \"Har
+        du sett Beck\""
+    - name: PHOTOCOLLAGE
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles foton i l\xE4genheten"
+      examples: "\"Vilka fina foton\" ; \"Vilka \xE4r det p\xE5 fotot\" ; \"F\xE5r
+        jag se p\xE5 dina foton Olle\""
+    - name: DVD
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles DVDer/filmer."
+      examples: "\"Vilka filmer har du h\xE4r?\" ; \"Gillar du att kolla p\xE5 film?\"
+        ; \"Har du sett den h\xE4r filmen?\" ; \"Vad m\xE5nga DVDer\" ; \"Gillar
+        du DVD\""
+    - name: POSTER
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles posters/affischer/planscher"
+      examples: "\"Vad \xE4r det f\xF6r affisch?\"; \"Du gillar Iron Maiden ser jag\"
+        ; \"Ber\xE4tta om den d\xE4r postern\" ; \"Vad \xE4r det f\xF6r band p\xE5
+        planschen?\""
+    - name: HAIR
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles frisyr/h\xE5r."
+      examples: "\"Vad fin du \xE4r i h\xE5ret idag\" ; \"Snygg frisyr\" ;\"Har du
+        klippt dig?\" , \"Vilket fint h\xE5r du har Olle\" ; \"Vad fint h\xE5r du
+        har Olle\""
+    - name: STRESS
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: SKAPA TRYGGHET"
+      description: "Anv\xE4ndaren h\xE4nvisar till stresstermometern f\xF6r att hj\xE4lpa
+        brukaren att s\xE4tta ord p\xE5 eller f\xF6rst\xE5 sin stressniv\xE5."
+      examples: "\"Var \xE4r du p\xE5 stresstermometern nu?\" ; \"K\xE4nns det som
+        gult eller r\xF6tt?\" ; \"Ska vi titta p\xE5 stresstermometern?\" ; \"Du
+        kanske \xE4r uppe p\xE5 gult nu?\""
+    - name: COMPLIMENT
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
+      description: "Anv\xE4ndaren ger en generell komplimang till brukaren som inte
+        \xE4r kopplad till situationen, beteende eller aktivitet."
+      examples: "\"Vad fin du \xE4r i h\xE5ret idag\" ; \"Snygg jacka\" ; \"Vad fin
+        du \xE4r\" ; \"Du ser glad ut idag\""
+  beatEngineSettings:
+    barkIntervalMin: 15
+    barkIntervalMax: 20
+    presenceDistance: 1.5
+    eyeContactAngle: 15
+    maxQueueAge: 10
+    starRatingThresholds:
+    - 20
+    - 40
+    - 60
+    - 80
+    - 100
+    initialArousalValues:
+    - Olle:34
+    firstBeat: 2

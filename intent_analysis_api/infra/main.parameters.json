@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "swedencentral"
+    },
+    "baseName": {
+      "value": ""
+    },
+    "appServiceSku": {
+      "value": "P0V3"
+    },
+    "openAiDeploymentName": {
+      "value": "gpt-41-mini-dzs"
+    },
+    "openAiModelName": {
+      "value": "gpt-4.1-mini"
+    }
+  }
+}

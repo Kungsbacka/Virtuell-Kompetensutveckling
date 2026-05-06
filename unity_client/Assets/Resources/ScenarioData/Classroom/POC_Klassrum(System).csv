@@ -1,0 +1,9 @@
+﻿Parameter;Value;Kommentar
+BarkIntervalMin;4;Min tid mellan idle-dialoggrupper
+BarkIntervalMax;8;Max tid mellan idle-dialoggrupper
+NearDistanceMeters;2;Presence=true om spelaren är nära target
+EyeContactAngleDeg;17;EyeContact=true om blickriktning inom vinkel
+ArousalValues;"Dante:0;Jazmine:0;Theo:0";Initiala arousalvärden
+StarRatingThresholds;"20;40;60;80;100";"5 stjärnor;4 stjärnor;3 stjärnor;2 stjärnor;1 stjärna (Beat_6_Completed = Snittvärde på arousal för Dante/Jasmine/Theo)"
+MaxQueueAge;6;Om en regel eller ett event triggas men inte kan spelas upp direkt (eftersom att en dialog redan pågår). Hur länge får det ligga i kön innan det anses som inaktuellt och kastas bort från kön
+FirstBeat;10;Första beatet i scenariot

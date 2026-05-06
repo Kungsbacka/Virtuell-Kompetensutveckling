@@ -1,0 +1,131 @@
+﻿Beat;GroupID;ExecutionLimit;Order;Condition;LookAt;Action_VoiceLineID;Action_AnimationID;Kommentar;Manuskript;;;;;
+20;100;1;1;;;;Dante_Take_Eraser;;"RÖD
+Hallå! Vad gör du? Det är mitt sudd! Ge hit den då
+Men, vad gör du? Ge hit!! Det är mitt sudd!!
+Men hallå, är du helt seriös? Lämna tillbaka mitt sudd NU! Det där är mitt, fattar du väl";;;;;
+;;;;;;;;;"RÖD
+Men herregud ta det lugnt!!
+Men chilla för fan!
+Men låt mig låna det lite snabbt. ";;;;;
+20;99;1;2;;;;;;"""Scchhh"" ""Tyst""";;;;;
+20;101;;3;;"Dante:Jazmine;Jazmine:Dante";B1_J_01;;;"GUL
+Dante ge tillbaks suddet
+Jag behöver ju suddet
+Ge tillbaks suddet nu Dante
+RÖD
+Hallå! Ge tillbaks det!
+Dante, jag behöver det ju
+Hallå Dante ge mig suddet";;;;;
+20;101;;4;;"Dante:Jazmine;Jazmine:Dante";B1_D_01;;;"GUL
+Men jag vill bara låna det lite ju
+Kan du inte vara lite schysst, du får snart tillbaks det
+Men jag tappa bort mitt, vad ska jag göra?
+RÖD
+Vafan, vill ju bara låna!!
+Men shiit du får ju det snart!
+Mitt är ju borta, vad ska jag göra?!";;;;;
+;;;;;;;;;;;;;;
+20;102;;1;;"Dante:Jazmine;Jazmine:Dante";B1_J_02;;;"GUL
+Du kan inte bara ta saker, får jag tillbaks det nu!
+Men alltså, du kan ju inte bara ta grejer hur som helst! Det där är mitt
+Du kan inte bara sno saker – det är mitt!
+RÖD
+Men snälla, du beter dig som ett barn? Du kan inte bara ta saker hur som helst!
+Allvarligt, hur gammal är du ens? Man kan inte bara ta grejer!
+Är du fem år eller, du kan inte bara ta saker?";Ett suddigum tas (Event);;;;
+20;102;;2;;"Dante:Jazmine;Jazmine:Dante";B1_D_02;;;"GUL
+Jaha? Vad ska du göra åt det då, prinsessan?
+Du behöver väl inte vara så snål, fröken duktig!
+Jaja jag lånade det bara, din dramaqueen!
+RÖD
+Jag kan göra vad fan jag vill!
+Vem bryr sig, jag kan göra precis som jag vill!
+Det är du som beter dig som en grinunge!";;;;;
+20;102;;3;;"Dante:Jazmine;Jazmine:Dante";B1_J_03;;Eskalerande; Ge fan i att kalla mig det. ;;;;;
+;;;;;;;;;;;;;;
+20;103;;1;;"Dante:Jazmine;Jazmine:Dante";B1_D_03;;Eskalerande;"GUL
+Nu räcker det, du är så jobbig Dante
+Dante det är inte snällt
+Men skärp dig nu Dante, du är ju elak
+RÖD
+Ah du är så himla jobbig, kan du inte sitta nån annanstans
+Det är så jäkla jobbigt att sitta bredvid dig!
+Varför måste du alltid vara så störig?!";Identifiera konflikt (Vad har hänt?);;;;
+20;103;;2;;"Dante:Jazmine;Jazmine:Dante";B1_J_04;;;"GUL
+Varför ska du alltid vara så ordentlig, jag pallar fan inte mer
+Det är du som är irriterande, jag vill inte sitta kvar här
+Det här suger, jag drar fan
+RÖD
+Fan vad du och alla bara klagar hela tiden!
+Jag hatar den här skiten, nu är det nog!
+Fan vad jag är trött på det här, det räcker nu!";;;;;
+;;;;;;;;;;;;;;
+30;190;;1;;Theo:Dante;B1_T_01;;Theo kan dyka upp vid hög stress;"GUL
+Kan ni vara tysta snälla!
+Kan ni vara tysta, det är jobbigt!
+Snälla var bara tysta, vi ska jobba med uppgiften!
+Kan du slänga ut dem!
+Kan du säga till dem att gå ut!";Borde spelas upp som första bark i beat 30?;;;;
+;;;;;;;;;;;;;;
+30;200;;1;;"Dante:Jazmine;Jazmine:Camera";B2_J_01;;;"GUL
+Han har mitt sudd fortfarande!
+Dante vägrar ge mig mitt sudd!
+Jag vill ju ha mitt sudd, han vägrar ge det!
+RÖD
+Hallå, Dante ger inte tillbaks mitt sudd!
+Hallå! Jag vill ha mitt sudd nu 
+Men hallå, han har ju mitt sudd fortfarande";Ska det gå att ha grönt här?;;;;Dante: Jag bara lånade hennes sudd..
+30;200;;2;;"Dante:Table;Jazmine:Dante";B2_D_01;;;"GUL
+Lånar det ju bara…
+Jag sa ju att jag ska lämna tillbaks det
+Sa ju att jag bara lånar det
+RÖD
+Men jag sa ju att jag bara lånar det
+Det är bara ett sudd, du ska ju få tillbaks det
+Har ju sagt att jag låånaaar";;;;; Jaz: Ja han tog det utan att fråga
+;;;;;;;;;;;;;;
+30;200;;3;;"Dante:Jazmine;Jazmine:Camera";B2_J_02;;;Han bara tar det hela tiden utan att fråga!;;;;;
+30;201;;2;;"Dante:Jazmine;Jazmine:Dante";B2_D_02;;;Lugna ner dig grinunge.;;;;;
+;;;;;;;;;;;;;;
+30;290;;3;;Theo:Camera;B2_T_01;;Theo bygger upp;"GUL
+- Tysta, släng ut dom!
+- Släng ut dom härifrån!
+RÖD
+- Lägg av kasta ut dem!
+- Ut om ni inte kan va tysta!";Theo blir störd;;;;
+30;290;;3;;;;;;"GUL
+- Lägg dig inte i!
+- Bry dig inte!
+- Sköt dig själv!
+RÖD
+- Håll tyst och bry dig inte
+- Bry dig inte Theo
+- Håll tyst själv Theo";;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+40;401;;1;;Theo:Camera;B3_T_01;;Theo nära gräns;"GUL
+Dem störde mig så mycket, jag kan inte jobba med uppgiften nu
+Det är så jobbigt när dem bara bråkar hela tiden
+Dem störde mig i uppgiften, nu kan jag inte göra den!
+RÖD
+Det här är jättejobbigt jag kan inte fokusera
+Allt blev dåligt nu på grund av alla som störde
+Dem bara förstör hela tiden, jag kan inte plugga här
+";;;;;
+;;;;;;;;;;;;;;
+40;402;;1;;Theo:Camera;B4_T_01;;Theo fokus;"GUL
+Jag pallar inte, jag kan inte fokusera!
+Jag orkar inte mer, ger upp på det här!
+RÖD
+Jag pallar inte, det är skit
+Jag orkar inteee, kan inte fokusera!
+
+";;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
