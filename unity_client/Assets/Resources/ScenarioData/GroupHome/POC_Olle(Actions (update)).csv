@@ -165,14 +165,17 @@ Bark;Timeline;"Olle
 Vad gör du?
 Varför säger du inget?
 Snart kommer Cleo, min tjej
+Min mage vill ha mat
 GUL
 Varför står du bara där?
 Ska du hjälpa mig eller?
 Ska du hjälpa mig eller, hallå?
+Jagt känner mig stressad
 RÖD
 Hallå? Hallå!
 Hjälp mig då!
-Vad ska jag göra?!";Bark_[arousal:gron|gul|rod]_[[abc]];;
+Vad ska jag göra?!
+*frustar*";Bark_[arousal:gron|gul|rod]_[[abcd]];;
 Generic_Apartment;Timeline;Olle;"Jag tycker tavlorna är fina / Mm tack / 
 Jag vill inte prata om lägenheten nu / Sluta titta på mina grejer!
 Rör inte mina saker! / Sluta prata om lägenheten!";Generic_Apartment_[arousal:gron|gul|rod]_[[ab]];;
@@ -205,6 +208,9 @@ Generic_Hair;Timeline;Olle;"Frisören gjorde det bra / Jag gillar rött hår / J
 Jag vill inte visa / Inte om det nu / Sluta prata om hår 
 Jag blir arg nu / Sluta! / Sluta prata om hår!";Generic_Hair_[arousal:gron|gul|rod]_[[abc]];;
 Generic_Compliment;Timeline;Olle;Mm / Tack tack / Hmm / Kanske / Okej.. / Mm…;Generic_Compliment_[arousal:gron|gul|rod]_[[ab]];;
+Generic_Schedule;Timeline;Olle;"dag ska vi repa med bandet / *fniss* / Jag tror min mage vill ha mat
+Mina rutiner är viktiga för mig / Schemat är fel, någon har ändrat / Det är fel i schemat
+Jag har aldrig sett dig innan / Jävla personal / Det är kaos för mig nu";Generic_schedule_[arousal:gron|gul|rod]_[[abc]];;
 ;;;;;;
 Insult;Timeline;Olle;"Allt är fel / Jag orkar inte mer / Nej nej nej
 Jävla personal / Jag orkar inte mer / Vafan

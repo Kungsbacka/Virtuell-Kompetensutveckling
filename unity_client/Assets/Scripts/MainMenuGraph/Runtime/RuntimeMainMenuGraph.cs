@@ -91,6 +91,7 @@ public class RuntimeText : RuntimeDrawable {
 [Serializable]
 public class RuntimeImage : RuntimeDrawable {
     public Sprite Sprite;
+    public int Width;
     public int Height;
 
     public override void Populate(Transform parent, IMainMenuInterface menuInterface) {
@@ -98,9 +99,12 @@ public class RuntimeImage : RuntimeDrawable {
         image.sprite = Sprite;
         image.preserveAspect = true;
         image.transform.SetParent(parent);
-        image.rectTransform.sizeDelta = new Vector2(image.rectTransform.sizeDelta.x, Height);
         image.transform.localPosition = Vector3.zero;
         image.transform.localScale = Vector3.one;
+
+        var layoutElement = image.AddComponent<LayoutElement>();
+        layoutElement.preferredHeight = Height;
+        layoutElement.preferredWidth = Width;
     }
 }
 
@@ -168,18 +172,41 @@ public class RuntimeCalibrateVoiceNode : RuntimeActionNode {
     public string OnFailNodeId;
 
     public override void Execute(IMainMenuInterface menuInterface) {
-        VoiceCalibration voiceCalibration = menuInterface.GetVoiceCalibration();
-        var onCalibrationCompleted = new Action<float, float, bool>((aggressiveLevel, whisperLevel, detectedVoice) => {
-            SceneTransitionData.SetAggressiveLevel(aggressiveLevel);
-            SceneTransitionData.SetWhisperLevel(whisperLevel);
-            if (detectedVoice && !string.IsNullOrEmpty(OnSuccessNodeId)) {
-                menuInterface.OnLoadNode(OnSuccessNodeId);
-            } else if (!detectedVoice && !string.IsNullOrEmpty(OnFailNodeId)) {
-                menuInterface.OnLoadNode(OnFailNodeId);
+        EnsureOrAskForPermission(
+            onGranted: () => {
+                VoiceCalibration voiceCalibration = menuInterface.GetVoiceCalibration();
+                var onCalibrationCompleted = new Action<float, float, bool>((aggressiveLevel, whisperLevel, detectedVoice) => {
+                    SceneTransitionData.SetAggressiveLevel(aggressiveLevel);
+                    SceneTransitionData.SetWhisperLevel(whisperLevel);
+                    if (detectedVoice && !string.IsNullOrEmpty(OnSuccessNodeId)) {
+                        menuInterface.OnLoadNode(OnSuccessNodeId);
+                    } else if (!detectedVoice && !string.IsNullOrEmpty(OnFailNodeId)) {
+                        menuInterface.OnLoadNode(OnFailNodeId);
+                    }
+                });
+                voiceCalibration.StartCalibrateVoice(CalibrateVoiceDuration, onCalibrationCompleted);
+            },
+            onDenied: () => {
+                // Not handled now
             }
-        });
-        if (voiceCalibration != null) {
-            voiceCalibration.StartCalibrateVoice(CalibrateVoiceDuration, onCalibrationCompleted);
+        );
+    }
+
+    private void EnsureOrAskForPermission(Action onGranted, Action onDenied) {
+        const string audioPermission = "android.permission.RECORD_AUDIO";
+        bool hasUserAuthorizedPermission = UnityEngine.Android.Permission.HasUserAuthorizedPermission(audioPermission);
+        if (!hasUserAuthorizedPermission) {
+            var callbacks = new UnityEngine.Android.PermissionCallbacks();
+            callbacks.PermissionDenied += permission => {
+                onDenied();
+            };
+            callbacks.PermissionGranted += permission => {
+                onGranted();
+            };
+
+            UnityEngine.Android.Permission.RequestUserPermission(audioPermission, callbacks);
+        } else {
+            onGranted();
         }
     }
 }

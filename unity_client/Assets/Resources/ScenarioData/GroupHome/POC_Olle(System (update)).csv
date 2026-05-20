@@ -1,6 +1,6 @@
 ﻿Parameter;Value;Kommentar
-BarkIntervalMin;15;Min tid mellan idle-dialoggrupper
-BarkIntervalMax;20;Max tid mellan idle-dialoggrupper
+BarkIntervalMin;10;Min tid mellan idle-dialoggrupper
+BarkIntervalMax;15;Max tid mellan idle-dialoggrupper
 NearDistanceMeters;1,5;Presence=true om spelaren är nära target
 EyeContactAngleDeg;15;EyeContact=true om blickriktning inom vinkel
 ArousalValues;Olle:34;Initiala arousalvärden

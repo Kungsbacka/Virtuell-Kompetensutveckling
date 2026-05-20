@@ -26,13 +26,15 @@ THEO_SHUTDOWN_30;30;;1000;0;Theo>=90;;;;;Theo_Shutdown;0;0;5;;Theo stänger av (
 BEAT_30_COMPLETE;30;40;5;0;BeatTimer>=15&Dante<=50&Jazmine<=50;;;;;;;;;;Theo är lugn och återgår till arbete;
 GAME_OVER_30;30;80;4;0;Dante>=100&Jazmine>=100;;;Lugna ner situationen mellan Dante och Jazmine.;;;;;;;;
 ;;;;;;;;;;;;;;;;
-BEAT_40_START;40;;1000;0;OnBeatStart&Theo<50;;;;;;;;;Theo=50;;
+BEAT_40_START;40;;1000;1;OnBeatStart;;;;;Broadcast_TheoBeatStart;;;;;;1
+BEAT_40_START_CALM;40;;1000;0;OnBeatStart&Theo<50;;;;;;;;;Theo=50;;
 ERASER_TAUNT;40;;1000;0;Dante>=70;;;;;Dante_Taunt;5;3;6;"Jazmine:20;Theo:10";Dante provocerar med suddet;
 BEAT_40_COMPLETE;40;50;1000;0;BeatTimer>=1&Theo<34;;;;;;;;;;Theo är lugn och återgår till arbete;
 ;;;;;;;;;;;;;;;;
 THEO_COVER_EARS;40;;1000;0;Theo>=70;;;;;Theo_CoverEars;0;0;8;;Theo håller för öronen tidigt;
 THEO_SHUTDOWN_40;40;;1000;0;Theo>=90;;;;;Theo_Shutdown;0;0;5;;Theo stänger av (fail-risk);
 GAME_OVER_40;40;80;4;0;Theo>=100;;;LUGNA THEO: Tänk på att även lugna Theo;;;;;;;;
+BEAT_40_END;40;;1000;1;OnBeatEnd;;;;;Broadcast_TheoBeatEnd;;;;;;1
 ;;;;;;;;;;;;;;;;
 BEAT_50_PASSIVE;50;55;4;0;BeatTimer>10&!IsUserTalking;;;BEKRÄFTA KLASSEN: Bekräfta resten av klassen när situationen har lugnat sig.;;;;;;;;
 ;;;;;;;;;;;;;;;;
@@ -44,7 +46,7 @@ BEAT_70_START;70;;1000;0;OnBeatStart;;;;;EndingTimeline_Bad;;;;;;
 BEAT_80_START;80;;1000;0;OnBeatStart;;;;;EndingTimeline_GameOver;;;;;Scenen slutar automatiskt om spelaren är inaktiv I sista beatet.;
 FADE_OUT_SLOW;;;0;1;Broadcast:FadeOutSlow;;;;;FadeOut_Slow;;;;;;
 FADE_OUT_FAST;;;0;1;Broadcast:FadeOutFast;;;;;FadeOut_Fast;;;;;;
-TRANSITION_TO_FEEDBACK;;;0;1;Broadcast:EndScenario;;;;;EndScenario;;;;;;
+TRANSITION_TO_FEEDBACK;;;0;1;Broadcast:EndScenario;;;;;"TeleportToFeedback;EndScenario";;;;;;
 ;;;;;;;;;;;;;;;;
 BEAT_20_TICK;20;;0;1;OnIdleTick&Post:EraserTaken;;;;;;;;;"Dante:1.3;Jazmine:1;Theo:1.5";;1
 BEAT_30_TICK;30;;0;1;OnIdleTick;;;;;;;;;"Dante:1.3;Jazmine:1;Theo:1.5";;1

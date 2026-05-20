@@ -2741,6 +2741,23 @@ MonoBehaviour:
     mostRelevant: 
     additionalCondition: Beat>=5
   - lookAt: []
+    beatActionIds:
+    - Generic_Schedule
+    arousalChanges:
+    - Olle:-10
+    executionLimit: 0
+    actionFeedbackPos: "SKAPA TRYGGHET (SCHEMA): Bra att du skapar lugn och trygghet
+      och h\xE4nvisar til Olles schema- det \xE4r grunden i bem\xF6tandet."
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    beat: 0
+    intent: SCHEDULE
+    presence: 
+    eyeContact: 
+    mostRelevant: 
+    additionalCondition: Beat>=5
+  - lookAt: []
     beatActionIds: []
     arousalChanges:
     - Olle:-5
@@ -3247,7 +3264,7 @@ MonoBehaviour:
   - actionId: Bark
     actionType: Timeline
     agent: Olle
-    resourceName: 'Bark_[arousal:gron|gul|rod]_[[abc]]'
+    resourceName: 'Bark_[arousal:gron|gul|rod]_[[abcd]]'
   - actionId: Generic_Apartment
     actionType: Timeline
     agent: Olle
@@ -3296,6 +3313,10 @@ MonoBehaviour:
     actionType: Timeline
     agent: Olle
     resourceName: 'Generic_Compliment_[arousal:gron|gul|rod]_[[ab]]'
+  - actionId: Generic_Schedule
+    actionType: Timeline
+    agent: Olle
+    resourceName: 'Generic_schedule_[arousal:gron|gul|rod]_[[abc]]'
   - actionId: Insult
     actionType: Timeline
     agent: Olle
@@ -3926,7 +3947,7 @@ MonoBehaviour:
       description: "F\xF6rklarar att Kajsa \xE4r sjuk och att man \xE4r d\xE4r som
         vikarie."
       examples: "\"Kajsa \xE4r sjuk idag, s\xE5 jag ska hj\xE4lpa dig ist\xE4llet.\",
-        \"Jag \xE4r h\xE4r f\xF6r att Kajsa inte kunde komma\""
+        \"Jag \xE4r h\xE4r f\xF6r att Kajsa inte kunde komma\" ; \"Kajsa \xE4r ledig.\""
     - name: VALIDERA
       color: Green
       shortDescription: "DU ANV\xC4NDE: VALIDERA"
@@ -3945,7 +3966,15 @@ MonoBehaviour:
       shortDescription: "DU ANV\xC4NDE: F\xD6RMINSKA"
       description: "Att vifta bort personens oro eller f\xF6rs\xF6ka byta \xE4mne
         f\xF6r abrupt utan validering"
-      examples: "\"Det \xE4r inget att oroa sig f\xF6r.\", \"\xC4sch, strunt i det.\""
+      examples: "\"Det \xE4r v\xE4l ingen fara att Kajsa \xE4r sjuk.\" ; \"Det \xE4r
+        inget att oroa sig f\xF6r.\"; \"\xC4sch, strunt i det.\" ; \"Det \xE4r v\xE4l
+        inte s\xE5 farligt.\"; \"Det \xE4r ingen stor grej.\"; \"Du beh\xF6ver inte
+        bli s\xE5 uppr\xF6rd.\" ; \"Det \xE4r lugnt.\" ; \"Det \xE4r bara att \xE4ta
+        det som finns.\" ; \"Nu g\xE5r vi vidare\" ;  \"T\xE4nk inte p\xE5 det.\"
+        ;  \"Du f\xE5r sl\xE4ppa det d\xE4r nu.\" ; \"Korv och spaghetti \xE4r n\xE4stan
+        samma sak.\"; \"Det \xE4r ju fortfarande mat.\" ; \"Nu stressar du upp dig
+        i on\xF6dan.\" ; \"Du t\xE4nker f\xF6r mycket.\" ; \"F\xF6rs\xF6k att inte
+        t\xE4nka p\xE5 det.\""
     - name: AVLEDA_INTRESSE
       color: Green
       shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
@@ -3983,7 +4012,7 @@ MonoBehaviour:
         kunskap eller kontroll i situationen, vilket kan skapa otrygghet hos brukaren."
       examples: "\"Jag vet inte.\" ; \"Jag \xE4r inte s\xE4ker.\" ; \"Jag har inte
         riktigt koll.\"; \"Jag vet inte hur det blir.\" ; \"Jag vet inte vad vi ska
-        g\xF6ra nu.\""
+        g\xF6ra nu.\" ; \"Det d\xE4r vet inte jag\""
     - name: IRRELEVANT
       color: Black
       shortDescription: "DU ANV\xC4NDE: IRRELEVANT"
@@ -3995,7 +4024,7 @@ MonoBehaviour:
       description: "Anv\xE4nds n\xE4r personalen ger korta, neutrala bekr\xE4ftelser
         f\xF6r att visa att de lyssnar, utan att tillf\xF6ra nytt inneh\xE5ll eller
         styra situationen vidare. L\xE5g prioritet."
-      examples: '"Mm" ; "Jaa" ; "Okej"; "Aha"'
+      examples: '"Mm" ; "Jaa" ; "Okej"; "Aha" ; "Jaha"'
     - name: GE_UTRYMME
       color: Green
       shortDescription: "DU ANV\xC4NDE: GE UTRYMME"
@@ -4126,7 +4155,7 @@ MonoBehaviour:
       shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
       description: "Anv\xE4ndaren fr\xE5gar eller pratar om Beck eller Olles DVDer"
       examples: "\"Tycker du om Beck\" ; \"Vad m\xE5nga Beck filmer du har\" ; \"Har
-        du sett Beck\""
+        du sett Beck\" ; \"\xC4r det Beck jag ser?\""
     - name: PHOTOCOLLAGE
       color: Green
       shortDescription: "DU ANV\xC4NDE: AVLEDA (INTRESSE)"
@@ -4169,9 +4198,16 @@ MonoBehaviour:
         \xE4r kopplad till situationen, beteende eller aktivitet."
       examples: "\"Vad fin du \xE4r i h\xE5ret idag\" ; \"Snygg jacka\" ; \"Vad fin
         du \xE4r\" ; \"Du ser glad ut idag\""
+    - name: SCHEDULE
+      color: Green
+      shortDescription: "DU ANV\xC4NDE: SKAPA TRYGGHET (SCHEMA)"
+      description: "Anv\xE4ndaren fr\xE5gar eller pratar om Olles schema"
+      examples: "\"Kolla p\xE5 ditt schema\" ; \"Ska vi kolla p\xE5 ditt schema\"
+        ; \"D\xE4r \xE4r ditt schema\" ; \"H\xE4r st\xE5r vad som h\xE4nder idag\"
+        \"Vi kan kolla tillsammans p\xE5 schemat\""
   beatEngineSettings:
-    barkIntervalMin: 15
-    barkIntervalMax: 20
+    barkIntervalMin: 10
+    barkIntervalMax: 15
     presenceDistance: 1.5
     eyeContactAngle: 15
     maxQueueAge: 10

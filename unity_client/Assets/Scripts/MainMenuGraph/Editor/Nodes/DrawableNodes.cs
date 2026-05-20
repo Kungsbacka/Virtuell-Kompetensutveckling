@@ -73,12 +73,14 @@ public class ImageNode : Node, IDrawableNode {
     protected override void OnDefinePorts(IPortDefinitionContext context) {
         context.AddOutputPort<ILayoutConnector>("Layout").Build();
         context.AddInputPort<Sprite>("Sprite").Build();
+        context.AddInputPort<int>("Width").WithDefaultValue(150).Build();
         context.AddInputPort<int>("Height").WithDefaultValue(150).Build();
     }
 
     public RuntimeDrawable EvaluateDrawableNode(Dictionary<INode, string> nodeIdMap) {
         return new RuntimeImage {
             Sprite = MainMenuGraph.ResolvePortValue<Sprite>(GetInputPortByName("Sprite")),
+            Width = MainMenuGraph.ResolvePortValue<int>(GetInputPortByName("Width")),
             Height = MainMenuGraph.ResolvePortValue<int>(GetInputPortByName("Height")),
         };
     }

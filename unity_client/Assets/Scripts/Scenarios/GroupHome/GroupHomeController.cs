@@ -6,7 +6,8 @@ using UnityEngine.UI;
 public class GroupHomeController : ScenarioController, IAudioPathResolver {
 
     [Header("Stress Meter")]
-    [SerializeField] private Image stressMeterContainer;
+    [SerializeField] private GameObject stressMeterContainer;
+    [SerializeField] private Image stressMeter;
     [SerializeField] private Sprite stressGreen;
     [SerializeField] private Sprite stressYellow;
     [SerializeField] private Sprite stressRed;
@@ -98,8 +99,8 @@ public class GroupHomeController : ScenarioController, IAudioPathResolver {
         }
         if (sprite != currentStressSprite) {
             currentStressSprite = sprite;
-            if (stressMeterContainer != null) {
-                stressMeterContainer.sprite = sprite;
+            if (stressMeter != null) {
+                stressMeter.sprite = sprite;
             }
         }
     }

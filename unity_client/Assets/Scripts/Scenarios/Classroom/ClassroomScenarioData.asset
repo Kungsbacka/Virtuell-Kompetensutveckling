@@ -471,8 +471,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 20
@@ -491,8 +491,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 20
@@ -511,8 +511,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 20
@@ -531,8 +531,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 20
@@ -551,8 +551,8 @@ MonoBehaviour:
     - Theo:15
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 20
@@ -3125,8 +3125,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 30
@@ -3145,8 +3145,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 30
@@ -3165,8 +3165,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 30
@@ -3185,8 +3185,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 30
@@ -3205,8 +3205,8 @@ MonoBehaviour:
     - Theo:15
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 30
@@ -5687,8 +5687,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 40
@@ -5707,8 +5707,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 40
@@ -5727,8 +5727,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 40
@@ -5747,8 +5747,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 40
@@ -5767,8 +5767,8 @@ MonoBehaviour:
     - Theo:15
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 40
@@ -8941,8 +8941,8 @@ MonoBehaviour:
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 50
@@ -8956,13 +8956,13 @@ MonoBehaviour:
     beatActionIds:
     - R_DIVERT_D
     arousalChanges:
-    - Dante:40
+    - Dante:20
     - Jazmine:0
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 50
@@ -8977,12 +8977,12 @@ MonoBehaviour:
     - R_DIVERT_J
     arousalChanges:
     - Dante:0
-    - Jazmine:30
+    - Jazmine:20
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 50
@@ -8997,12 +8997,12 @@ MonoBehaviour:
     - R_DIVERT_J
     arousalChanges:
     - Dante:0
-    - Jazmine:30
+    - Jazmine:20
     - Theo:0
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 50
@@ -9018,11 +9018,11 @@ MonoBehaviour:
     arousalChanges:
     - Dante:0
     - Jazmine:0
-    - Theo:30
+    - Theo:20
     executionLimit: 0
     actionFeedbackPos: 
-    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda eleven och f\xF6rs\xF6k ist\xE4llet
-      bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
+    actionFeedbackNeg: "AVVISA: Undvik att avf\xE4rda elevens k\xE4nsla och f\xF6rs\xF6k
+      ist\xE4llet bem\xF6ta det som s\xE4gs med lugn och f\xF6rst\xE5else."
     nextBeat: 0
     changeBeatBeforeAction: 0
     beat: 50
@@ -9985,7 +9985,7 @@ MonoBehaviour:
   - actionId: R_ASK_RETURN_TAUNT
     actionType: VoiceLine
     agent: Dante
-    resourceName: 'taunt_d_[arousal:green|yellow|red]'
+    resourceName: 'taunt_d_[arousal:green|yellow|red]_[[1234]]'
   - actionId: R_ASK_RETURN_FAIL
     actionType: VoiceLine
     agent: Dante
@@ -10005,7 +10005,7 @@ MonoBehaviour:
   - actionId: R_ASK_FAIL_J
     actionType: VoiceLine
     agent: Jazmine
-    resourceName: 'blame_j_[arousal:green_[[12]]|yellow_[[12]]|red_[[1]]'
+    resourceName: 'blame_j_[arousal:green_[[12]]|yellow_[[12]]|red_[[1]]]'
   - actionId: R_SCOLD_D
     actionType: VoiceLine
     agent: Dante
@@ -10029,7 +10029,7 @@ MonoBehaviour:
   - actionId: R_GOOD_BEHAVIOUR_T
     actionType: VoiceLine
     agent: Theo
-    resourceName: 'instruct_behavior_t_[arousal:green_[[123]]|yellow_[[12]]|red_[[123]]]'
+    resourceName: 'instruct_behavior_t_[arousal:green_[[123]]|yellow_[[123]]|red_[[12]]]'
   - actionId: R_INSULT_D
     actionType: VoiceLine
     agent: Dante
@@ -10045,11 +10045,11 @@ MonoBehaviour:
   - actionId: R_DIVERT_D
     actionType: VoiceLine
     agent: Dante
-    resourceName: 'divert_d_[arousal:green|yellow|red]'
+    resourceName: 'divert_d_[arousal:green|yellow|red]_[[123]]'
   - actionId: R_DIVERT_J
     actionType: VoiceLine
     agent: Jazmine
-    resourceName: 'divert_j_[arousal:green|yellow|red]'
+    resourceName: 'divert_j_[arousal:green|yellow|red]_[[123]]'
   - actionId: R_DIVERT_T
     actionType: VoiceLine
     agent: Theo
@@ -10057,11 +10057,11 @@ MonoBehaviour:
   - actionId: R_DIVERT_QUESTION_J
     actionType: VoiceLine
     agent: Jazmine
-    resourceName: 'divert_question_j_[arousal:green|yellow|red]'
+    resourceName: 'divert_question_j_[arousal:green|yellow|red]_[[123]]'
   - actionId: R_DIVERT_QUESTION_D
     actionType: VoiceLine
     agent: Dante
-    resourceName: 'divert_question_d_[arousal:green|yellow|red]'
+    resourceName: 'divert_question_d_[arousal:green|yellow|red]_[[12]]'
   - actionId: R_DIVERT_QUESTION_T
     actionType: VoiceLine
     agent: Theo
@@ -10161,15 +10161,15 @@ MonoBehaviour:
   - actionId: R_CONFIRM_D
     actionType: VoiceLine
     agent: Dante
-    resourceName: 'instruct_behavior_d_green_[12]'
+    resourceName: 'instruct_behavior_d_green_[[12]]'
   - actionId: R_CONFIRM_J
     actionType: VoiceLine
     agent: Jazmine
-    resourceName: 'instruct_behavior_j_green_[23]'
+    resourceName: 'instruct_behavior_j_green_[[23]]'
   - actionId: R_CONFIRM_T
     actionType: VoiceLine
     agent: Theo
-    resourceName: 'instruct_behavior_t_green_[23]'
+    resourceName: 'instruct_behavior_t_green_[[23]]'
   - actionId: DANTE
     actionType: VoiceLine
     agent: Dante
@@ -10342,6 +10342,18 @@ MonoBehaviour:
     actionType: Broadcast
     agent: 
     resourceName: StartWrite
+  - actionId: Broadcast_TheoBeatStart
+    actionType: Broadcast
+    agent: 
+    resourceName: TheoBeatStart
+  - actionId: Broadcast_TheoBeatEnd
+    actionType: Broadcast
+    agent: 
+    resourceName: TheoBeatEnd
+  - actionId: TeleportToFeedback
+    actionType: Teleport
+    agent: Camera
+    resourceName: D_FeedbackPosition
   events:
   - lookAt: []
     beatActionIds:
@@ -10690,6 +10702,22 @@ MonoBehaviour:
     triggerCooldown: 4
     ignoreQueue: 0
   - lookAt: []
+    beatActionIds:
+    - Broadcast_TheoBeatStart
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_40_START
+    beat: 40
+    conditions:
+    - OnBeatStart
+    skipDebugLog: 1
+    triggerCooldown: 1000
+    ignoreQueue: 1
+  - lookAt: []
     beatActionIds: []
     arousalChanges:
     - Theo=50
@@ -10698,7 +10726,7 @@ MonoBehaviour:
     actionFeedbackNeg: 
     nextBeat: 0
     changeBeatBeforeAction: 0
-    eventId: BEAT_40_START
+    eventId: BEAT_40_START_CALM
     beat: 40
     conditions:
     - OnBeatStart&Theo<50
@@ -10785,6 +10813,22 @@ MonoBehaviour:
     skipDebugLog: 0
     triggerCooldown: 4
     ignoreQueue: 0
+  - lookAt: []
+    beatActionIds:
+    - Broadcast_TheoBeatEnd
+    arousalChanges: []
+    executionLimit: 0
+    actionFeedbackPos: 
+    actionFeedbackNeg: 
+    nextBeat: 0
+    changeBeatBeforeAction: 0
+    eventId: BEAT_40_END
+    beat: 40
+    conditions:
+    - OnBeatEnd
+    skipDebugLog: 1
+    triggerCooldown: 1000
+    ignoreQueue: 1
   - lookAt: []
     beatActionIds: []
     arousalChanges: []
@@ -10913,6 +10957,7 @@ MonoBehaviour:
     ignoreQueue: 1
   - lookAt: []
     beatActionIds:
+    - TeleportToFeedback
     - EndScenario
     arousalChanges: []
     executionLimit: 0
@@ -11054,25 +11099,26 @@ MonoBehaviour:
   intentInstructions:
     instructionsStart: "*Roll*: Du \xE4r en expert p\xE5 l\xE5gaffektivt bem\xF6tande
       (LAB) och klassrumsdynamik. Din uppgift \xE4r att analysera en l\xE4rares uttalande
-      (User Input) i en VR-simulering.\n*K\xE4rnprincip (LAB)*: Utg\xE5ngspunkten
+      (User Input) i en VR-simulering.\r\n*K\xE4rnprincip (LAB)*: Utg\xE5ngspunkten
       \xE4r att \"elever som kan uppf\xF6ra sig, g\xF6r det\". L\xE4rarens roll \xE4r
       att beh\xE5lla lugnet, undvika att eskalera konflikter och anv\xE4nda ett affektivt
-      bem\xF6tande.\n\n**SITUATION:**\nDante har tagit Jazmines suddgummi, vilket
-      har lett till ett verbalt br\xE5k. Theo sitter i n\xE4rheten och uppmanar dem
-      att sluta br\xE5ka.\n\n**HANTERING AV TRANSKRIBERING (Viktigt!):**\nInput \xE4r
-      transkriberat tal. Tolka kontextuellt:\n1. **Renskrivning:** F\xE5nga upp kontexten
-      utifr\xE5n situationen och tolka den som en logisk mening.\n2. **Fonetisk tolkning:**
-      \xD6vers\xE4tt ljudliknande ord till r\xE4tt namn om det passar situationen
-      (t.ex. 'tio' = Theo. 'tante' = Dante. 'min' = Jazmine).\n3. **Kontextuell gissning:**
-      Om input \xE4r fragmenterad, tolka den utifr\xE5n l\xE4rarens troliga intention
-      i situationen.\n\n**BED\xD6MNING AV INTENTION**\nV\xE4lj ut den intention som
-      b\xE4st matchar uttalandet och situationen. Om flera intentioner passar, v\xE4lj
-      den som \xE4r mest relevant.\nTex \"Hej, hur g\xE5r det h\xE4r d\xE5?\" \xE4r
-      mer en fr\xE5ga \xE4n en h\xE4lsning. Om fler intentioner passar lika mycket,
-      v\xE4lj den intentionen som upplevs som mest negativ eftersom det \xE4r den
-      som har st\xF6rst p\xE5verkan p\xE5 stressniv\xE5n.\n\n**TILL\xC5TNA INTENTIONER:**"
-    instructionsEnd: "Svara exakt och endast med ett JSON-objekt:\n{ \"intent\":
-      string, \"names\": string[] }\n - F\xF6rklaring \"intent\": Matchande intention.\n
+      bem\xF6tande.\r\n\r\n**SITUATION:**\r\nDante har tagit Jazmines suddgummi,
+      vilket har lett till ett verbalt br\xE5k. Theo sitter i n\xE4rheten och uppmanar
+      dem att sluta br\xE5ka.\r\n\r\n**HANTERING AV TRANSKRIBERING (Viktigt!):**\r\nInput
+      \xE4r transkriberat tal. Tolka kontextuellt:\r\n1. **Renskrivning:** F\xE5nga
+      upp kontexten utifr\xE5n situationen och tolka den som en logisk mening.\r\n2.
+      **Fonetisk tolkning:** \xD6vers\xE4tt ljudliknande ord till r\xE4tt namn om
+      det passar situationen (t.ex. 'tio' = Theo. 'tante' = Dante. 'min' = Jazmine).\r\n3.
+      **Kontextuell gissning:** Om input \xE4r fragmenterad, tolka den utifr\xE5n
+      l\xE4rarens troliga intention i situationen.\r\n\r\n**BED\xD6MNING AV INTENTION**\r\nV\xE4lj
+      ut den intention som b\xE4st matchar uttalandet och situationen. Om flera intentioner
+      passar, v\xE4lj den som \xE4r mest relevant.\r\nTex \"Hej, hur g\xE5r det h\xE4r
+      d\xE5?\" \xE4r mer en fr\xE5ga \xE4n en h\xE4lsning. Om fler intentioner passar
+      lika mycket, v\xE4lj den intentionen som upplevs som mest negativ eftersom
+      det \xE4r den som har st\xF6rst p\xE5verkan p\xE5 stressniv\xE5n.\r\n\r\n**TILL\xC5TNA
+      INTENTIONER:**"
+    instructionsEnd: "Svara exakt och endast med ett JSON-objekt:\r\n{ \"intent\":
+      string, \"names\": string[] }\r\n - F\xF6rklaring \"intent\": Matchande intention.\r\n
       - F\xF6rklaring \"names\": *Tilltalade* elever. Notera att detta ej inkluderar
       elever man talar OM (tex \"Jazmine, flytta bort fr\xE5n Dante\" - h\xE4r tilltalas
       enbart Jazmine)."
@@ -11167,7 +11213,8 @@ MonoBehaviour:
       color: Green
       shortDescription: "DU ANV\xC4NDE: VISA OMTANKE"
       description: "L\xE4rare fr\xE5gar eleven hur den m\xE5r, om den \xE4r okej."
-      examples: "\"Hur m\xE5r du?\" ; \"Hur st\xE5r det till?\" ; \"Hur \xE4r l\xE4get?\""
+      examples: "\"Hur m\xE5r du?\" ; \"Hur st\xE5r det till?\" ; \"Hur \xE4r l\xE4get?\"
+        ; \"Hur g\xE5r det f\xF6r dig\" ; \"G\xE5r det bra f\xF6r dig?\""
     - name: TA_PAUS
       color: Green
       shortDescription: "DU ANV\xC4NDE: TA PAUS"
@@ -11228,7 +11275,7 @@ MonoBehaviour:
         ett lugnt men best\xE4mt s\xE4tt."
       examples: "\"H\xE4r inne delar vi sudd med varann om man fr\xE5gar f\xF6rst\";
         \"Anv\xE4nd din inomhusr\xF6st, tack\"; \"H\xE4r fr\xE5gar vi innan vi tar
-        ett sudd\""
+        ett sudd\" ; \"H\xE4r r\xE4cker vi upp handen\""
     - name: "S\xC4TT_GR\xC4NS"
       color: Green
       shortDescription: "DU ANV\xC4NDE: S\xC4TT GR\xC4NS"
@@ -11236,7 +11283,8 @@ MonoBehaviour:
         som inte \xE4r det, p\xE5 ett lugnt men best\xE4mt s\xE4tt."
       examples: "\"Det d\xE4r \xE4r inte okej\" ; \"Det beh\xF6ver inte bli en s\xE5
         stor grej f\xF6r det\" ; \"S\xE5 g\xF6r vi inte h\xE4r\" ; \"Nu r\xE4cker
-        det, det d\xE4r bryter mot reglerna\""
+        det, det d\xE4r bryter mot reglerna\" ; \"Nu r\xE4cker det\" ; \"S\xE5 pratar
+        vi inte h\xE4r\""
     - name: SEPARERA
       color: Green
       shortDescription: "DU ANV\xC4NDE: SEPARERA"
@@ -11276,7 +11324,7 @@ MonoBehaviour:
         eller bryter mot grundl\xE4ggande regler"
       examples: "\"Sk\xE4rp er\" ; \"Ut h\xE4rifr\xE5n\" ; \"Nu r\xE4cker det\" ;
         \"Nu f\xE5r det vara nog!\" ; \"Vad h\xE5ller ni p\xE5 med egentligen?\"
-        ; \"Sluta genast!\""
+        ; \"Sluta genast!\" ; \"Nu f\xE5r du l\xE4gga av\""
     - name: HOT
       color: Red
       shortDescription: "DU ANV\xC4NDE: HOTA"
@@ -11286,26 +11334,28 @@ MonoBehaviour:
         slutar blir det konsekvenser\" ; \"Annars ringer jag hem\" ; \"Du f\xE5r
         l\xE4mna klassrummet om det forts\xE4tter\""
     - name: AVVISA
-      color: Red
+      color: Black
       shortDescription: "DU ANV\xC4NDE: AVVISA"
-      description: "L\xE4raren avf\xE4rdar elevens beteende, k\xE4nsla eller \xF6nskem\xE5l
-        utan att bem\xF6ta det."
-      examples: "\"Nej, det d\xE4r st\xE4mmer inte\" ; \"S\xE5 \xE4r det inte\" ;
-        \"Sluta nu bara\""
+      description: "Anv\xE4nds n\xE4r l\xE4raren avf\xE4rdar eller bagatelliserar
+        elevens k\xE4nsla, upplevelse eller oro utan att f\xF6rs\xF6ka f\xF6rst\xE5
+        eller bem\xF6ta den."
+      examples: "\"S\xE5 farligt \xE4r det inte\" ; \"Det d\xE4r beh\xF6ver du inte
+        bli arg f\xF6r\" ; \"Sl\xE4pp det bara\" ; \"Det \xE4r inget att bry sig
+        om\" ; \"Sluta nu bara\""
     - name: "TILLR\xC4TTAVISA"
       color: Red
       shortDescription: "DU ANV\xC4NDE: TILLR\xC4TTAVISA"
       description: "L\xE4raren korrigerar ett beteende genom att peka ut vad som
         \xE4r fel, ofta med en mer skarp eller tillr\xE4ttavisande ton."
       examples: "\"S\xE5 d\xE4r g\xF6r man inte\" ; \"Nu f\xE5r du sluta med det
-        d\xE4r\" ; \"Det d\xE4r \xE4r fel\""
+        d\xE4r\" ; \"Det d\xE4r \xE4r fel\" ; \"Det d\xE4r var inte okej\""
     - name: UTPEKA
       color: Red
       shortDescription: "DU ANV\xC4NDE: UTPEKA"
       description: "L\xE4raren riktar uppm\xE4rksamhet mot en elevs beteende inf\xF6r
         andra, ofta p\xE5 ett s\xE4tt som kan upplevas utpekande."
       examples: "\"Du pratar n\xE4r alla ska jobba\" ; \"Theo, vad g\xF6r du egentligen?\"
-        ; \"Nu \xE4r det du som st\xF6r\""
+        ; \"Nu \xE4r det du som st\xF6r\" ; \"Nu f\xE5r du sluta\""
     - name: BESKYLLA
       color: Red
       shortDescription: "DU ANV\xC4NDE: BESKYLLA"
@@ -11339,19 +11389,19 @@ MonoBehaviour:
       color: 
       shortDescription: 
       description: "L\xE4raren s\xE4ger enbart Dantes namn f\xF6r att p\xE5kalla
-        hans uppm\xE4rksamhet, \nutan ytterligare inneh\xE5ll eller instruktion."
+        hans uppm\xE4rksamhet, \r\nutan ytterligare inneh\xE5ll eller instruktion."
       examples: '"Dante" ; "Dante?" ; "Dante!"'
     - name: JAZMINE
       color: 
       shortDescription: 
       description: "L\xE4raren s\xE4ger enbart Jazmines namn f\xF6r att p\xE5kalla
-        hans uppm\xE4rksamhet, \nutan ytterligare inneh\xE5ll eller instruktion"
+        hans uppm\xE4rksamhet, \r\nutan ytterligare inneh\xE5ll eller instruktion"
       examples: '"Jazmine" ; "Jazmine?" ; "Jazmine!"'
     - name: THEO
       color: 
       shortDescription: 
       description: "L\xE4raren s\xE4ger enbart Theos namn f\xF6r att p\xE5kalla hans
-        uppm\xE4rksamhet, \nutan ytterligare inneh\xE5ll eller instruktion"
+        uppm\xE4rksamhet, \r\nutan ytterligare inneh\xE5ll eller instruktion"
       examples: '"Theo" ; "Theo?" ; "Theo!"'
     - name: VAD_SA_DANTE
       color: 
